@@ -93,8 +93,15 @@ def test_import_rejects_missing_corrupt_or_incompatible_evidence(archive, fault)
         recovery.verify_imports(donor, ledger, plan["grid"], adapter)
 
 
-def test_code_compatibility_accepts_only_the_exact_teardown_and_import_changes():
-    old_supervisor = subprocess.check_output(["git", "show", f"{recovery.SOURCE_REVISION}:experiments/c04/supervisor.py"])
+def test_code_compatibility_accepts_only_the_exact_teardown_and_import_changes(monkeypatch):
+    old_supervisor = b"synthetic original supervisor bytes"
+
+    def read_archived_code(command, *, cwd):
+        assert command == ["git", "show", f"{recovery.SOURCE_REVISION}:experiments/c04/supervisor.py"]
+        assert cwd == recovery.ROOT
+        return old_supervisor
+
+    monkeypatch.setattr(subprocess, "check_output", read_archived_code)
     old = {"grid": {"scope": "synthetic"}, "code": {"science.py": "1" * 64,
            "experiments/c04/supervisor.py": sha256(old_supervisor).hexdigest()}}
     current = old | {"code": old["code"] | {recovery.IMPORT_MODULE: "2" * 64,
@@ -106,6 +113,9 @@ def test_code_compatibility_accepts_only_the_exact_teardown_and_import_changes()
             recovery.code_compatibility(old, current | {"code": current["code"] | {name: "3" * 64}})
     with pytest.raises(ValueError, match="scientific"):
         recovery.code_compatibility(old, current | {"grid": {}})
+    old["code"]["experiments/c04/supervisor.py"] = "4" * 64
+    with pytest.raises(ValueError, match="Archived V1 code drift"):
+        recovery.code_compatibility(old, current)
 
 
 def test_successor_uses_absolute_deadline_and_exclusive_lock(tmp_path):

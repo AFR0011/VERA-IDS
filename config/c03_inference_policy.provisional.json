@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "status": "provisional_review",
+  "parent_claim_id": "C03",
+  "dataset": "CICIoT2023",
+  "protocol": "B_day_file",
+  "comparison": "visible_K_plus_U_minus_blind_K",
+  "changed_factor": "validation_information",
+  "require_identical_test_population": true,
+  "require_paired_prediction_alignment_before_resampling": true,
+  "label_set_id": "Protocol_B_seven_class_including_true_Unknown",
+  "primary_metrics": [
+    "C03-MF1",
+    "C03-UDR"
+  ],
+  "supporting_metrics": [
+    "C03-FUR-K",
+    "C03-FUR-A",
+    "C03-BFPR",
+    "C03-REJ"
+  ],
+  "methods": [
+    "max_confidence",
+    "margin",
+    "entropy",
+    "family_conditional"
+  ],
+  "primary_budget": "0.03",
+  "sensitivity_budgets": [
+    "0.01",
+    "0.05",
+    "0.10"
+  ],
+  "model_seeds": [
+    123,
+    124,
+    125,
+    126,
+    127
+  ],
+  "eligible_holdouts": null,
+  "equal_seed_weight": true,
+  "equal_eligible_family_weight": true,
+  "complete_grid_required_for_primary": true,
+  "infeasible_pair_numeric_delta": null,
+  "population_inference": {
+    "status": "not_assessed",
+    "requires_authenticated_independent_source_groups": true,
+    "requires_validated_sampling_model": true,
+    "inferential_tests_authorized": false
+  },
+  "conditional_multiplicity": {
+    "status": "proposed_not_authorized",
+    "correction": "Holm",
+    "familywise_alpha": 0.05,
+    "hypotheses": 8,
+    "family": "four_methods_times_two_coprimary_metrics",
+    "requires_valid_source_level_tests": true,
+    "hypothesis": "two_sided_signed_change_not_net_benefit"
+  },
+  "pilot": {
+    "family": "Botnet",
+    "model_seed": 123,
+    "pilot_informed": true,
+    "include_in_descriptive_primary_if_eligible": true,
+    "leave_one_cell_out_sensitivity": true,
+    "independent_confirmation": false
+  },
+  "forbid_pilot_derived_practical_margin": true,
+  "full_campaign_frozen": false,
+  "primary_test_outcomes_prospectively_selected_for_pilot": false,
+  "document_status": "D1_D2_D3_D4_approved_with_remaining_P1_P2_gates",
+  "labels_in_order": [
+    "Benign",
+    "BruteForce",
+    "DDoS",
+    "DoS",
+    "Other",
+    "Scan/Recon",
+    "Unknown"
+  ],
+  "net_benefit_hypothesis_approved": false
+}

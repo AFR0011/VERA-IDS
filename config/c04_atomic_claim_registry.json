@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "registry_status": "provisional",
+  "claims": [
+    {
+      "claim_id": "C04-UDR-SEED",
+      "statement": "Held-out-family test UDR varies across the five frozen partition seeds within the same construction and family on prepared CICIDS2017.",
+      "types": ["magnitude"],
+      "candidate_changed_factors": ["partition_seed"],
+      "metric_ids": ["test_unknown_detection_rate"],
+      "denominator_id": "true_held_out_family_rows_in_cell_test",
+      "fixed_anchors": ["prepared_CICIDS2017_corpus", "partition_construction", "held_out_family", "frozen_c04_fit_and_validation_selection_rules"],
+      "required_eligibility_gates": ["frozen_manifest_and_partition_support", "common_pretest_seal_and_pilot_bindings", "five_verified_UDR_values_per_complete_summary"],
+      "practical_margin": null,
+      "uncertainty_spec": "Report the frozen equally weighted five-seed median, minimum, maximum and range per construction and held-out family. Each seed uses its own test population. Leave Botnet's complete five-seed summaries unavailable when the pilot pair is excluded. Descriptive only on one prepared corpus.",
+      "multiplicity_family": null,
+      "evidence_paths": ["docs/RECKONING_C04_CAMPAIGN_PROTOCOL.md", "docs/RECKONING_C04_METHODS_AND_RESULTS.md", "outputs/evidence/c04_frozen_campaign.json"],
+      "definition_status": "frozen"
+    },
+    {
+      "claim_id": "C04-UDR-CONSTRUCTION",
+      "statement": "The signed group-safe minus contiguous UDR difference depends on the held-out family and partition seed on prepared CICIDS2017.",
+      "types": ["magnitude"],
+      "candidate_changed_factors": ["partition_construction"],
+      "metric_ids": ["test_unknown_detection_rate"],
+      "denominator_id": "true_held_out_family_rows_in_each_construction_test",
+      "fixed_anchors": ["prepared_CICIDS2017_corpus", "partition_seed", "held_out_family", "frozen_c04_fit_and_validation_selection_rules"],
+      "required_eligibility_gates": ["frozen_manifest_and_partition_support", "common_pretest_seal_and_pilot_bindings", "verified_construction_pair_with_distinct_test_population_provenance"],
+      "practical_margin": null,
+      "uncertainty_spec": "Report the equally weighted median and range of complete five-seed signed contrasts, retaining available per-seed contrasts in the companion analysis. Matching is by family and seed. The two test populations differ, so this is a descriptive partition contrast on one corpus.",
+      "multiplicity_family": null,
+      "evidence_paths": ["docs/RECKONING_C04_CAMPAIGN_PROTOCOL.md", "docs/RECKONING_C04_METHODS_AND_RESULTS.md", "outputs/evidence/c04_frozen_campaign.json"],
+      "definition_status": "frozen"
+    },
+    {
+      "claim_id": "C04-UDR-ORDER",
+      "statement": "Partition construction changes the order or tie of some held-out-family UDR pairs within the same partition seed on prepared CICIDS2017.",
+      "types": ["ordinal"],
+      "candidate_changed_factors": ["partition_construction"],
+      "metric_ids": ["test_unknown_detection_rate"],
+      "denominator_id": "family_pair_by_seed_with_four_defined_UDRs",
+      "fixed_anchors": ["prepared_CICIDS2017_corpus", "partition_seed", "held_out_family_pair", "frozen_c04_fit_and_validation_selection_rules"],
+      "required_eligibility_gates": ["frozen_manifest_and_partition_support", "common_pretest_seal_and_pilot_bindings", "exact_UDR_fractions_for_both_families_and_constructions"],
+      "practical_margin": null,
+      "uncertainty_spec": "Compare each exact fractional ordering or tie across constructions. Report changed and available counts. A complete ranking requires all six families in a construction-by-seed block. Descriptive only; comparisons share cells and corpus.",
+      "multiplicity_family": null,
+      "evidence_paths": ["docs/RECKONING_C04_CAMPAIGN_PROTOCOL.md", "docs/RECKONING_C04_METHODS_AND_RESULTS.md", "outputs/evidence/c04_frozen_campaign.json"],
+      "definition_status": "frozen"
+    }
+  ]
+}

@@ -41,6 +41,8 @@ config/local_paths.yml
 config/datasets.local.yml
 secrets/
 .release-audit/
+# Other local historical prepared-data roots at repository top level.
+/processed_V5?*/
 
 # Raw/prepared benchmark data and row-level outputs
 data/raw/

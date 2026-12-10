@@ -1,0 +1,324 @@
+{
+  "schema_version": 1,
+  "registry_status": "provisional",
+  "claims": [
+    {
+      "claim_id": "C03-MF1",
+      "statement": "Composed-system macro-F1 visible-minus-blind on fixed seven-label Protocol B test universe",
+      "types": [
+        "magnitude"
+      ],
+      "candidate_changed_factors": [
+        "validation_information"
+      ],
+      "metric_ids": [
+        "C03-MF1"
+      ],
+      "denominator_id": "fixed_seven_class_arithmetic_mean_of_class_f1",
+      "fixed_anchors": [
+        "dataset_source_version",
+        "representation",
+        "protocol",
+        "partition_id",
+        "heldout_family",
+        "model_seed",
+        "candidate_model_bank_identity",
+        "fitted_preprocessor_identity",
+        "selector_policy_identity",
+        "rejector_method",
+        "validation_rejection_budget",
+        "ordered_test_population_id",
+        "ordered_test_truth_hash",
+        "label_set_id",
+        "metric_definition_id"
+      ],
+      "required_eligibility_gates": [
+        "source_provenance",
+        "original_label_validity",
+        "label_and_support",
+        "feature_proxy_and_duplicate_audit",
+        "source_split_and_overlap_audit",
+        "supervised_selection_isolation",
+        "shared_model_bank",
+        "test_identity_and_pairing"
+      ],
+      "practical_margin": null,
+      "uncertainty_spec": "C03: descriptive fixed-corpus contrasts; source-population inference prohibited without authenticated independent source groups and validated sampling model; no pilot-derived equivalence margin",
+      "multiplicity_family": "C03_PRIMARY_8_HOLM_CONDITIONAL",
+      "evidence_paths": [
+        "docs/RECKONING_MASTER_CAMPAIGN_PLAN.md",
+        "docs/RECKONING_C03_FIXED_PILOT_RESULTS.md",
+        "experiments/c03/postseal/PILOT_SUCCESS.json",
+        "experiments/c03/C03_APPROVED_SELECTOR_POLICY.json",
+        "experiments/c03/c03_source_file_assignment_audit_v3.py",
+        "experiments/c03/c03_feature_proxy_preflight.py"
+      ],
+      "definition_status": "provisional"
+    },
+    {
+      "claim_id": "C03-UDR",
+      "statement": "Unknown detection rate visible-minus-blind",
+      "types": [
+        "magnitude"
+      ],
+      "candidate_changed_factors": [
+        "validation_information"
+      ],
+      "metric_ids": [
+        "C03-UDR"
+      ],
+      "denominator_id": "true_unknown_test_rows",
+      "fixed_anchors": [
+        "dataset_source_version",
+        "representation",
+        "protocol",
+        "partition_id",
+        "heldout_family",
+        "model_seed",
+        "candidate_model_bank_identity",
+        "fitted_preprocessor_identity",
+        "selector_policy_identity",
+        "rejector_method",
+        "validation_rejection_budget",
+        "ordered_test_population_id",
+        "ordered_test_truth_hash",
+        "label_set_id",
+        "metric_definition_id"
+      ],
+      "required_eligibility_gates": [
+        "source_provenance",
+        "original_label_validity",
+        "label_and_support",
+        "feature_proxy_and_duplicate_audit",
+        "source_split_and_overlap_audit",
+        "supervised_selection_isolation",
+        "shared_model_bank",
+        "test_identity_and_pairing"
+      ],
+      "practical_margin": null,
+      "uncertainty_spec": "C03: descriptive fixed-corpus contrasts; source-population inference prohibited without authenticated independent source groups and validated sampling model; no pilot-derived equivalence margin",
+      "multiplicity_family": "C03_PRIMARY_8_HOLM_CONDITIONAL",
+      "evidence_paths": [
+        "docs/RECKONING_MASTER_CAMPAIGN_PLAN.md",
+        "docs/RECKONING_C03_FIXED_PILOT_RESULTS.md",
+        "experiments/c03/postseal/PILOT_SUCCESS.json",
+        "experiments/c03/C03_APPROVED_SELECTOR_POLICY.json",
+        "experiments/c03/c03_source_file_assignment_audit_v3.py",
+        "experiments/c03/c03_feature_proxy_preflight.py"
+      ],
+      "definition_status": "provisional"
+    },
+    {
+      "claim_id": "C03-FUR-K",
+      "statement": "False Unknown rate among all known test rows visible-minus-blind",
+      "types": [
+        "magnitude"
+      ],
+      "candidate_changed_factors": [
+        "validation_information"
+      ],
+      "metric_ids": [
+        "C03-FUR-K"
+      ],
+      "denominator_id": "all_known_test_rows_including_benign",
+      "fixed_anchors": [
+        "dataset_source_version",
+        "representation",
+        "protocol",
+        "partition_id",
+        "heldout_family",
+        "model_seed",
+        "candidate_model_bank_identity",
+        "fitted_preprocessor_identity",
+        "selector_policy_identity",
+        "rejector_method",
+        "validation_rejection_budget",
+        "ordered_test_population_id",
+        "ordered_test_truth_hash",
+        "label_set_id",
+        "metric_definition_id"
+      ],
+      "required_eligibility_gates": [
+        "source_provenance",
+        "original_label_validity",
+        "label_and_support",
+        "feature_proxy_and_duplicate_audit",
+        "source_split_and_overlap_audit",
+        "supervised_selection_isolation",
+        "shared_model_bank",
+        "test_identity_and_pairing"
+      ],
+      "practical_margin": null,
+      "uncertainty_spec": "C03: descriptive fixed-corpus contrasts; source-population inference prohibited without authenticated independent source groups and validated sampling model; no pilot-derived equivalence margin",
+      "multiplicity_family": "C03_SUPPORTING_DESCRIPTIVE_ONLY",
+      "evidence_paths": [
+        "docs/RECKONING_MASTER_CAMPAIGN_PLAN.md",
+        "docs/RECKONING_C03_FIXED_PILOT_RESULTS.md",
+        "experiments/c03/postseal/PILOT_SUCCESS.json",
+        "experiments/c03/C03_APPROVED_SELECTOR_POLICY.json",
+        "experiments/c03/c03_source_file_assignment_audit_v3.py",
+        "experiments/c03/c03_feature_proxy_preflight.py"
+      ],
+      "definition_status": "provisional"
+    },
+    {
+      "claim_id": "C03-FUR-A",
+      "statement": "False Unknown rate among represented attack test rows visible-minus-blind",
+      "types": [
+        "magnitude"
+      ],
+      "candidate_changed_factors": [
+        "validation_information"
+      ],
+      "metric_ids": [
+        "C03-FUR-A"
+      ],
+      "denominator_id": "represented_attack_test_rows",
+      "fixed_anchors": [
+        "dataset_source_version",
+        "representation",
+        "protocol",
+        "partition_id",
+        "heldout_family",
+        "model_seed",
+        "candidate_model_bank_identity",
+        "fitted_preprocessor_identity",
+        "selector_policy_identity",
+        "rejector_method",
+        "validation_rejection_budget",
+        "ordered_test_population_id",
+        "ordered_test_truth_hash",
+        "label_set_id",
+        "metric_definition_id"
+      ],
+      "required_eligibility_gates": [
+        "source_provenance",
+        "original_label_validity",
+        "label_and_support",
+        "feature_proxy_and_duplicate_audit",
+        "source_split_and_overlap_audit",
+        "supervised_selection_isolation",
+        "shared_model_bank",
+        "test_identity_and_pairing"
+      ],
+      "practical_margin": null,
+      "uncertainty_spec": "C03: descriptive fixed-corpus contrasts; source-population inference prohibited without authenticated independent source groups and validated sampling model; no pilot-derived equivalence margin",
+      "multiplicity_family": "C03_SUPPORTING_DESCRIPTIVE_ONLY",
+      "evidence_paths": [
+        "docs/RECKONING_MASTER_CAMPAIGN_PLAN.md",
+        "docs/RECKONING_C03_FIXED_PILOT_RESULTS.md",
+        "experiments/c03/postseal/PILOT_SUCCESS.json",
+        "experiments/c03/C03_APPROVED_SELECTOR_POLICY.json",
+        "experiments/c03/c03_source_file_assignment_audit_v3.py",
+        "experiments/c03/c03_feature_proxy_preflight.py"
+      ],
+      "definition_status": "provisional"
+    },
+    {
+      "claim_id": "C03-BFPR",
+      "statement": "Benign-to-represented-attack false positive rate visible-minus-blind",
+      "types": [
+        "magnitude"
+      ],
+      "candidate_changed_factors": [
+        "validation_information"
+      ],
+      "metric_ids": [
+        "C03-BFPR"
+      ],
+      "denominator_id": "true_benign_test_rows",
+      "fixed_anchors": [
+        "dataset_source_version",
+        "representation",
+        "protocol",
+        "partition_id",
+        "heldout_family",
+        "model_seed",
+        "candidate_model_bank_identity",
+        "fitted_preprocessor_identity",
+        "selector_policy_identity",
+        "rejector_method",
+        "validation_rejection_budget",
+        "ordered_test_population_id",
+        "ordered_test_truth_hash",
+        "label_set_id",
+        "metric_definition_id"
+      ],
+      "required_eligibility_gates": [
+        "source_provenance",
+        "original_label_validity",
+        "label_and_support",
+        "feature_proxy_and_duplicate_audit",
+        "source_split_and_overlap_audit",
+        "supervised_selection_isolation",
+        "shared_model_bank",
+        "test_identity_and_pairing"
+      ],
+      "practical_margin": null,
+      "uncertainty_spec": "C03: descriptive fixed-corpus contrasts; source-population inference prohibited without authenticated independent source groups and validated sampling model; no pilot-derived equivalence margin",
+      "multiplicity_family": "C03_SUPPORTING_DESCRIPTIVE_ONLY",
+      "evidence_paths": [
+        "docs/RECKONING_MASTER_CAMPAIGN_PLAN.md",
+        "docs/RECKONING_C03_FIXED_PILOT_RESULTS.md",
+        "experiments/c03/postseal/PILOT_SUCCESS.json",
+        "experiments/c03/C03_APPROVED_SELECTOR_POLICY.json",
+        "experiments/c03/c03_source_file_assignment_audit_v3.py",
+        "experiments/c03/c03_feature_proxy_preflight.py"
+      ],
+      "definition_status": "provisional"
+    },
+    {
+      "claim_id": "C03-REJ",
+      "statement": "Realized overall rejection rate visible-minus-blind",
+      "types": [
+        "magnitude"
+      ],
+      "candidate_changed_factors": [
+        "validation_information"
+      ],
+      "metric_ids": [
+        "C03-REJ"
+      ],
+      "denominator_id": "all_test_rows",
+      "fixed_anchors": [
+        "dataset_source_version",
+        "representation",
+        "protocol",
+        "partition_id",
+        "heldout_family",
+        "model_seed",
+        "candidate_model_bank_identity",
+        "fitted_preprocessor_identity",
+        "selector_policy_identity",
+        "rejector_method",
+        "validation_rejection_budget",
+        "ordered_test_population_id",
+        "ordered_test_truth_hash",
+        "label_set_id",
+        "metric_definition_id"
+      ],
+      "required_eligibility_gates": [
+        "source_provenance",
+        "original_label_validity",
+        "label_and_support",
+        "feature_proxy_and_duplicate_audit",
+        "source_split_and_overlap_audit",
+        "supervised_selection_isolation",
+        "shared_model_bank",
+        "test_identity_and_pairing"
+      ],
+      "practical_margin": null,
+      "uncertainty_spec": "C03: descriptive fixed-corpus contrasts; source-population inference prohibited without authenticated independent source groups and validated sampling model; no pilot-derived equivalence margin",
+      "multiplicity_family": "C03_SUPPORTING_DESCRIPTIVE_ONLY",
+      "evidence_paths": [
+        "docs/RECKONING_MASTER_CAMPAIGN_PLAN.md",
+        "docs/RECKONING_C03_FIXED_PILOT_RESULTS.md",
+        "experiments/c03/postseal/PILOT_SUCCESS.json",
+        "experiments/c03/C03_APPROVED_SELECTOR_POLICY.json",
+        "experiments/c03/c03_source_file_assignment_audit_v3.py",
+        "experiments/c03/c03_feature_proxy_preflight.py"
+      ],
+      "definition_status": "provisional"
+    }
+  ]
+}

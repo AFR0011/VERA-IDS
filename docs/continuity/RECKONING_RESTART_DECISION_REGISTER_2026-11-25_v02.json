@@ -1,0 +1,362 @@
+{
+  "schema_version": 1,
+  "snapshot_date": "2026-11-25",
+  "snapshot_type": "non_authoritative_continuity_index",
+  "supersedes_master": false,
+  "user_authorized_training": false,
+  "p3_frozen": false,
+  "authority": {
+    "master_plan": "docs/RECKONING_MASTER_CAMPAIGN_PLAN.md",
+    "decision_log": "docs/continuity/RECKONING_RESTART_DECISION_REGISTER_2026-11-25_v02.json",
+    "repository": "https://github.com/AFR0011/VERA-IDS",
+    "branch": "post-comnet-archival-value",
+    "remote_head_verified": "5d749f2adc842b763913f57a514d25fc6b15f993",
+    "draft_pr": "https://github.com/AFR0011/VERA-IDS/pull/3",
+    "local_tree_sync": "Verified clean initial local tree at 9d896d5 on 2026-12-03; continuity and later C03/C04 files tracked; remote not rechecked",
+    "remote_head_reverified": "5d749f2adc842b763913f57a514d25fc6b15f993"
+  },
+  "milestones": {
+    "P0": "adopted",
+    "P1": "partial",
+    "P2": "partial",
+    "P3": "not_frozen",
+    "P4": "not_started_as_full_campaign",
+    "P5": "not_started_as_full_campaign",
+    "P6": "not_started_as_new_release"
+  },
+  "decisions_approved": [
+    {
+      "id": "C03-co-primary",
+      "decision": "Signed visible-minus-blind composed-system macro-F1 and UDR, four rejectors, 3pct known-validation budget primary"
+    },
+    {
+      "id": "C03-D1",
+      "decision": "Equal eligible-family and seed weighting"
+    },
+    {
+      "id": "C03-D2",
+      "decision": "Complete feasible paired grid mandatory for per-rejector primary estimand; infeasible means not_estimable, not zero"
+    },
+    {
+      "id": "C03-D3",
+      "decision": "Population inference only with independently verified units and justified model; Holm over 8 is proposed only"
+    },
+    {
+      "id": "C03-D4",
+      "decision": "Botnet seed123 pilot tagged pilot_informed, included if eligible; separately report exclude-cell sensitivity"
+    },
+    {
+      "id": "C04-contiguous",
+      "decision": "20 fixed source units, first-support-valid assignment under 10000 draws, 12/4/4 units, 200 family support, seeds123-127"
+    },
+    {
+      "id": "C04-group-safe-algorithm",
+      "decision": "Historical 84-feature 64-bit hash grouping and whole-group support repair retained for feasibility; not a claim of source independence"
+    },
+    {
+      "id": "EDGE-primary",
+      "decision": "Edge-IIoTset NO-GO third full primary Protocol B"
+    },
+    {
+      "id": "P0-third-source",
+      "decision": "Third independently collected environment requires admissible claim-matched measured replication attempt, not automatic third full Protocol B"
+    },
+    {
+      "id": "C04-01",
+      "date": "2026-12-03",
+      "decision": "Strict held-out-family exclusion from supervised Stage-1 training in future C04 pilots; historical results unchanged; feature novelty not guaranteed"
+    },
+    {
+      "id": "C04-02",
+      "date": "2026-12-03",
+      "decision": "Retain and disclose all 14 conflicting-label hash groups (217 rows); no filtering sensitivity or model fitting authorized"
+    },
+    {
+      "id": "C04-pilot-draft-scope",
+      "date": "2026-12-03",
+      "decision": "Draft both seed-123 constructions, Botnet held out. Design only; no fit authorization."
+    },
+    {
+      "id": "C04-pilot-design",
+      "date": "2026-12-04",
+      "decision": "Adopt the amended seed-123 two-construction Botnet protocol for implementation and synthetic verification",
+      "protocol": "docs/RECKONING_C04_BOTNET_PILOT_DRAFT.md"
+    },
+    {
+      "id": "C04-contiguous-stage1-rf8-readiness",
+      "date": "2026-12-04",
+      "decision": "Conditionally approve one contiguous seed-123 TRAIN-only Stage-1 fit with eight trees, two workers, strict Botnet exclusion and unchanged resource limits",
+      "authorization_status": "consumed"
+    },
+    {
+      "id": "C04-paired-seed123-botnet-execution",
+      "date": "2026-12-04",
+      "decision": "End incremental readiness probes and execute both complete seed-123 Botnet pilots under the reviewed protocol and paired pretest seal",
+      "authorization_status": "completed",
+      "execution_contract": "docs/RECKONING_C04_EXECUTION_CONTRACT.md",
+      "campaign_scientific_freeze": "config/c04_campaign_scientific_freeze.json",
+      "campaign_scientific_freeze_sha256": "1422f9f9a8dc0832db5453d999fcc3874a4b6927f192bdff9282d1bbce78c3ac",
+      "campaign_execution_authorized": false
+    }
+  ],
+  "evidence_status": [
+    {
+      "id": "C04-paired-seed123-botnet-execution",
+      "status": "COMPLETE",
+      "run_id": "c04-botnet-seed123-pilots-20261204",
+      "synthetic_tests_passed": 50,
+      "recovery_synthetic_tests_passed": 37,
+      "paired_seal_sha256": "acac6822da94383343befa053e9fc248dd13515f2b9840e1fa6fdb0b3a78a7ec",
+      "receipt": "experiments/c04/PAIRED_SEED123_PILOTS_RECEIPT.json",
+      "receipt_sha256": "2f02954d97c1c307ff46a221da53f025a71c4a9ccff72d3ceaf07e20a8d5c05d",
+      "summary": "Four full 300-tree models and two complete seed-123 test populations. Coarse Botnet UDR 138/666 contiguous and 147/948 group-safe.",
+      "campaign_execution_basis": "docs/RECKONING_C04_PILOT_EVIDENCE_AND_CAMPAIGN_BASIS.md"
+    },
+    {
+      "id": "C04-contiguous-stage1-rf8-readiness",
+      "status": "PASS",
+      "receipt": "experiments/c04/STAGE1_RF8_READINESS_RECEIPT.json",
+      "receipt_sha256": "be3f28bc6928971112531dfe69188b30657a35341975aef2a370e795f1da8ba3",
+      "input_sha256": "f27751047b861cf2cfcf4cc905a925c785d7733c4ccafbf04ce919ba63eb165c",
+      "configuration_sha256": "38c7b1eca88d06d16c555bd7fe453d6aaaeee23002b4997d273d723bd2579272",
+      "eligible_train_rows": 1219962,
+      "excluded_botnet_rows": 3385,
+      "fitted_trees": 8,
+      "elapsed_seconds": 115.532,
+      "peak_observed_worker_tree_rss_bytes": 1520054272,
+      "witness_score_identity": true,
+      "scope": "Engineering readiness only on contiguous TRAIN. Full-profile resource feasibility and scientific performance remain unmeasured."
+    },
+    {
+      "id": "C03-fixed-pilot",
+      "status": "verified_fixed_case_descriptive",
+      "detail": "CICIoT2023 Botnet seed123 1190899 paired ordered test rows; four rejectors, 3pct/1/5/10pct budgets; no source-level generalization"
+    },
+    {
+      "id": "C03-local-inference-contract",
+      "status": "user_local_pass",
+      "detail": "D1-D4 provisional additive registry and 30 focused tests passed; remote commit not verified"
+    },
+    {
+      "id": "C04-contiguous-assignment",
+      "status": "verified_metadata_five_seeds",
+      "detail": "Five distinct support-valid partitions; seed123 materialized, no new model runs"
+    },
+    {
+      "id": "C04-group-safe-assignment",
+      "status": "user_local_pass",
+      "detail": "Five distinct support-valid assignments, seed123 historical digest matched, two passes per seed, source unchanged; no model runs"
+    },
+    {
+      "id": "C04-semantic-v01",
+      "status": "engineering_timeout_not_scientific_failure",
+      "detail": "900s timeout, stable 0.82-0.94GiB worker RSS, no FINAL JSON; likely pipe-blockage hypothesis"
+    },
+    {
+      "id": "C04-semantic-v02",
+      "status": "verified_readonly_pass_with_semantic_restrictions",
+      "detail": "30 numeric LOAO support cells pass; five assignment hashes and source inventory match; 14 conflicting groups, 217 rows; independently reconstructed supports/exposures; 92.97 seconds, peak RSS 1132908544 bytes; available host RAM telemetry only",
+      "verified_date": "2026-12-03",
+      "receipt": "experiments/cicids_partition/SEMANTIC_PREFLIGHT_SUCCESS.json",
+      "sha256": "1ea631957fccc19fbf01b133e3d46670c39a02b07c5019479439d1ed3e8863d2"
+    },
+    {
+      "id": "C06-historical",
+      "status": "verified_descriptive",
+      "detail": "32 aggregate rows, 192 categories, 144 adjacent-budget transitions; scientific eligibility still not assessed"
+    },
+    {
+      "id": "C07-EFC-DOC",
+      "status": "fixed_case_pilots_verified",
+      "detail": "EFC native; DOC paper-rule tabular adaptation; no policy-matched superiority",
+      "doc_reverified_date": "2026-12-03",
+      "doc_detail": "Completed November 22; verifier passes; 64 epochs, selected 59, patience; two recovery tests passed in isolated Torch environment; no rerun",
+      "doc_receipt": "experiments/literature/DOC_RECOVERY_SUCCESS.json",
+      "doc_receipt_sha256": "14b0ab30903f0f7dc9cd6f3d00dfcc96c5492f9fc503bb49b88ac57907a3eb89"
+    },
+    {
+      "id": "C08-third-environment",
+      "status": "unresolved",
+      "detail": "IoT23 primary no-go recommended but no adopted closure; TON role conditional; Edge primary closed; independent claim-matched effect not yet confirmed"
+    },
+    {
+      "id": "C04-conflict-exact-values",
+      "status": "verified_readonly",
+      "date": "2026-12-03",
+      "detail": "All 84 processed predictors exactly equal within each of the 14 conflicting groups; 217 rows, independently checked column cardinality; 15.453s, peak RSS 928858112 bytes; no corpus-wide collision or label-truth claim",
+      "receipt": "experiments/cicids_partition/CONFLICT_VALUE_AUDIT_SUCCESS.json",
+      "sha256": "ac8a79fd8fcc8298f04ccc283bf13ce07040b62219e305ee5f4c5a0b02099862"
+    },
+    {
+      "id": "C04-model-input-groups",
+      "status": "verified_seed123_readonly",
+      "detail": "84 grouping columns include attempted_category; 83 model inputs exclude it; 1735180 hash groups and zero cross-split overlap in both projections; no post-transform or global collision claim",
+      "receipt": "experiments/cicids_partition/MODEL_INPUT_GROUP_AUDIT_SUCCESS.json",
+      "sha256": "6271aaa01ac265ea1f6b23aaac5ac0ac39136a4eb4d3e8c9116bfca1973d254c"
+    },
+    {
+      "id": "C04-fine-label-census",
+      "status": "verified_readonly",
+      "detail": "24 fine labels; coarse Botnet comprises 736 Botnet and 4067 Botnet - Attempted rows; all family totals reconciled; no relabeling",
+      "receipt": "experiments/cicids_partition/FINE_LABEL_CENSUS_SUCCESS.json",
+      "sha256": "ff5b0f573957a47ea952d61598270518862f45759e059fd9dff5841381ace44d"
+    }
+  ],
+  "open_decisions": [
+    {
+      "id": "C04-04",
+      "priority": "before_wider_P3",
+      "question": "Any inferential or claim-registry rules beyond the frozen descriptive C04 scientific specification",
+      "owner": "user"
+    },
+    {
+      "id": "C03-01",
+      "priority": "before_P3",
+      "question": "Eligible heldouts, source/capture and feature/proxy/overlap audits",
+      "owner": "audit_then_user",
+      "status": "existing_split_audit_complete_capture_eligibility_open",
+      "evidence": "docs/RECKONING_C03_ELIGIBILITY_AUDIT.md"
+    },
+    {
+      "id": "C03-02",
+      "priority": "before_P3",
+      "question": "Inferential unit and conditional Holm over 8, practical margins and net-benefit if desired",
+      "owner": "audit_then_user"
+    },
+    {
+      "id": "C07-01",
+      "priority": "before_P3",
+      "question": "Method fidelity and common comparable operating constraints",
+      "owner": "user_after_audit"
+    },
+    {
+      "id": "C08-01",
+      "priority": "before_P3",
+      "question": "IoT-23 closure, TON role, claim-matched independent third environment or documented no-go",
+      "owner": "user"
+    },
+    {
+      "id": "P1-01",
+      "priority": "before_P3",
+      "question": "Complete claim-scoped source/label/proxy/group audit across 5 datasets",
+      "owner": "audit_then_user"
+    },
+    {
+      "id": "P3-01",
+      "priority": "freeze_gate",
+      "question": "Freeze config/revision_campaign.yml and CAMPAIGN_FROZEN.json with versions, cells, metrics, independent-unit claims and resource feasibility",
+      "owner": "user_after_P1_P2"
+    }
+  ],
+  "next_action": {
+    "action": "Seek the publisher's row-to-capture crosswalk and original run manifest. A full capture-disjoint design requires additional eligible BruteForce source units or verified separate original runs. A reduced class universe requires a separate decision.",
+    "protocol": "docs/RECKONING_C03_ELIGIBILITY_AUDIT.md",
+    "permissions": "Documentation and metadata feasibility check completed. No external request, capture acquisition, rebuild, C03 model run or wider P3 freeze was authorized."
+  },
+  "c04_evidence_gate": {
+    "decision_id": "C04-03",
+    "date": "2026-12-10",
+    "status": "closed_verified_descriptive",
+    "methods_and_results": "docs/RECKONING_C04_METHODS_AND_RESULTS.md",
+    "claim_registry": "config/c04_atomic_claim_registry.json",
+    "receipt": "outputs/evidence/c04_frozen_campaign.json",
+    "sha256": "135606773485f2df1622bb633edc9e28a662b8d29a18d76445fd5dc7137044d6",
+    "claim_ids": [
+      "C04-UDR-SEED",
+      "C04-UDR-CONSTRUCTION",
+      "C04-UDR-ORDER"
+    ],
+    "wider_inference_decision": "C04-04 remains open",
+    "canonical_decision_log_readback_verified": true
+  },
+  "c03_eligibility_audit": {
+    "decision_id": "C03-01",
+    "date": "2026-12-10",
+    "status": "existing_split_audit_complete_capture_eligibility_open",
+    "receipt": "outputs/evidence/c03_eligibility_preflight.json",
+    "sha256": "cb7bc587cb90af233d99e1aa95dae61a30c39396d35ed636f9c26d5a6fa60198",
+    "findings": "outputs/evidence/c03_eligibility_findings.json",
+    "findings_sha256": "4bb7f14fa6623a05be128c051bd0f5fba3c8f215c489dbb8a64a44b7061a10f8",
+    "capture_archive_revision": "dac6afc7c1f6242202abf6059932e4c4d166e662",
+    "capture_independent_holdouts": 0
+  },
+  "c04_frozen_campaign_closeout": {
+    "run_id": "c04-frozen-campaign-v1-successor-06",
+    "status": "COMPLETE",
+    "terminal_sha256": "2b5432e2627d02bb0a721efd63b121aea63d7319fe5dc6664d8e9774ebdf5021",
+    "common_pretest_seal_sha256": "bb349a4b8ff6500fb2f9fcd28a8b3989c3d344ea2a5d9fe003b258a476ea3d98",
+    "frozen_summary_sha256": "6910e467146692b56924e09d3ef190c17d1024420ab1f52f90bd1c99e6d0c640",
+    "closeout_sha256": "f946764a0bae0c93716b127313931647f31c40a9640b648f00e561cb043ad5a3",
+    "canonical_decision_log_readback_verified": true
+  },
+  "c04_readiness_decision_log_readback": {
+    "date": "2026-12-04",
+    "preserved_existing_content_blocks": 510,
+    "appended_decision_paragraphs_verified": 5
+  },
+  "c04_paired_pilot_decision_log_readback": {
+    "date": "2026-12-04",
+    "preserved_existing_content_blocks": 528,
+    "appended_decision_paragraphs_verified": 5
+  },
+  "verification_boundaries": [
+    "not a campaign freeze",
+    "assignment repeats not independent datasets",
+    "row count support not capture provenance",
+    "hash-group isolation does not prove collision-free grouping",
+    "source inventory digest not raw dataset byte hash",
+    "C03 pilot consulted before final co-primary rules",
+    "C04 v01 timeout yields no semantic outcome",
+    "no new optional IoT23/TON/Edge model experiment authorization"
+  ],
+  "canonical_docs_sync": {
+    "date": "2026-11-25",
+    "decision_log": "append_readback_verified",
+    "master_plan": "dated_pointer_append_readback_verified",
+    "project_repo": "not_committed_by_assistant",
+    "research_scope_changed": false,
+    "continuity_v02": "prepared; no local repo installation or commit verified",
+    "december_3": {
+      "decision_log": "dated audit and decisions entry appended and readback verified",
+      "master_plan": "unchanged"
+    },
+    "december_3_followup": {
+      "status": "append_readback_verified_all_prior_paragraphs_preserved",
+      "scope": "exact conflicting values, 83-input grouping, fine-label census, draft-both-Botnet choice; design still pending"
+    }
+  },
+  "continuity_revision": "v0.2",
+  "revision_note": "December 3 verified continuation supersedes pending November operational states; historical observations retained; strict Stage-1 exclusion and conflict retention approved, no new fitting",
+  "local_handoff_installation": {
+    "status": "VERIFIED_LOCAL_2026-12-03",
+    "last_observed_attempts": [
+      "Original ZIP missing on first extraction attempt after docs/continuity directory was created",
+      "Original ZIP present on second attempt, but existing-directory safety check threw before extraction"
+    ],
+    "continuity_directory": "tracked files verified at clean initial HEAD 9d896d5",
+    "branch_last_observed": "post-comnet-archival-value",
+    "untracked_last_observed": [
+      "C03_P1_D1_D4_PROVISIONAL_BUNDLE.zip",
+      "C03_PROVISIONAL_HANDOFF.md",
+      "RECKONING_CONTINUITY_HANDOFF_2026-11-25.zip",
+      "c04_group_safe_seed_audit_readonly.py",
+      "c04_group_safe_semantic_preflight_readonly.py",
+      "c04_group_safe_semantic_preflight_readonly_v02.py",
+      "config/c03_atomic_claim_registry.provisional.json",
+      "config/c03_inference_policy.provisional.json",
+      "docs/RECKONING_C03_P1_INFERENCE_CONTRACT_v03.md",
+      "src/ids_eval_framework/src/c03_inference.py",
+      "tests/test_c03_inference_contract.py",
+      "tests/test_doc_recovery_fit.py"
+    ],
+    "untested_untracked_file": "Historical observation superseded: tracked DOC recovery test passed 2 cases in isolated Torch environment on December 3",
+    "prohibited_shortcuts": [
+      "Expand-Archive -Force",
+      "git add . without review",
+      "git reset --hard",
+      "assume local = remote"
+    ],
+    "next_action": "No extraction needed; use current next_action above"
+  },
+  "last_verified_update": "2026-12-03"
+}

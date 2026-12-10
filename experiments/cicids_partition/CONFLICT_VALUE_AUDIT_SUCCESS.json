@@ -1,0 +1,166 @@
+{
+  "all_14_groups_exactly_equal": true,
+  "assignment_sha256": "44b48ca56a8240b938ebb5e02c93ab814c94f411a761f08d87403d4df3cc2c7a",
+  "audit_sha256": "82d345ab088000e986dba79575319afbb85c6c88eb9677cc2c490b0c9b71caf6",
+  "available_host_ram": "TELEMETRY_ONLY",
+  "boundary": "No claim of corpus-wide collision freedom, near-duplicate absence, label truth or source independence",
+  "comparison": "Parsed equality with paired missing values equal; no tolerance; independently checked column cardinality",
+  "deadline_seconds": 900,
+  "elapsed_seconds": 15.452999999979511,
+  "features": 84,
+  "groups": [
+    {
+      "all_predictors_exactly_equal": true,
+      "differing_columns": [],
+      "family_counts": {
+        "Benign": 1,
+        "Scan/Recon": 1
+      },
+      "group_id": "G01",
+      "rows": 2
+    },
+    {
+      "all_predictors_exactly_equal": true,
+      "differing_columns": [],
+      "family_counts": {
+        "Benign": 1,
+        "Scan/Recon": 3
+      },
+      "group_id": "G02",
+      "rows": 4
+    },
+    {
+      "all_predictors_exactly_equal": true,
+      "differing_columns": [],
+      "family_counts": {
+        "Benign": 1,
+        "Scan/Recon": 64
+      },
+      "group_id": "G03",
+      "rows": 65
+    },
+    {
+      "all_predictors_exactly_equal": true,
+      "differing_columns": [],
+      "family_counts": {
+        "Benign": 1,
+        "Scan/Recon": 1
+      },
+      "group_id": "G04",
+      "rows": 2
+    },
+    {
+      "all_predictors_exactly_equal": true,
+      "differing_columns": [],
+      "family_counts": {
+        "Benign": 1,
+        "Scan/Recon": 43
+      },
+      "group_id": "G05",
+      "rows": 44
+    },
+    {
+      "all_predictors_exactly_equal": true,
+      "differing_columns": [],
+      "family_counts": {
+        "Benign": 1,
+        "Scan/Recon": 18
+      },
+      "group_id": "G06",
+      "rows": 19
+    },
+    {
+      "all_predictors_exactly_equal": true,
+      "differing_columns": [],
+      "family_counts": {
+        "Benign": 1,
+        "Scan/Recon": 4
+      },
+      "group_id": "G07",
+      "rows": 5
+    },
+    {
+      "all_predictors_exactly_equal": true,
+      "differing_columns": [],
+      "family_counts": {
+        "Benign": 1,
+        "Scan/Recon": 23
+      },
+      "group_id": "G08",
+      "rows": 24
+    },
+    {
+      "all_predictors_exactly_equal": true,
+      "differing_columns": [],
+      "family_counts": {
+        "Benign": 1,
+        "Scan/Recon": 10
+      },
+      "group_id": "G09",
+      "rows": 11
+    },
+    {
+      "all_predictors_exactly_equal": true,
+      "differing_columns": [],
+      "family_counts": {
+        "Benign": 1,
+        "Scan/Recon": 3
+      },
+      "group_id": "G10",
+      "rows": 4
+    },
+    {
+      "all_predictors_exactly_equal": true,
+      "differing_columns": [],
+      "family_counts": {
+        "Benign": 1,
+        "Scan/Recon": 25
+      },
+      "group_id": "G11",
+      "rows": 26
+    },
+    {
+      "all_predictors_exactly_equal": true,
+      "differing_columns": [],
+      "family_counts": {
+        "Benign": 1,
+        "Scan/Recon": 2
+      },
+      "group_id": "G12",
+      "rows": 3
+    },
+    {
+      "all_predictors_exactly_equal": true,
+      "differing_columns": [],
+      "family_counts": {
+        "Benign": 1,
+        "Scan/Recon": 4
+      },
+      "group_id": "G13",
+      "rows": 5
+    },
+    {
+      "all_predictors_exactly_equal": true,
+      "differing_columns": [],
+      "family_counts": {
+        "Benign": 2,
+        "Scan/Recon": 1
+      },
+      "group_id": "G14",
+      "rows": 3
+    }
+  ],
+  "max_worker_rss_bytes": 4294967296,
+  "peak_worker_rss_bytes": 928858112,
+  "prior_source_sha256": "1c198cbecaa9645920c8f503583a043db0e90e8ccb2bc3225bf8d7fb336e0486",
+  "scope": "READ_ONLY_EXACT_VALUES_WITHIN_PREVIOUS_14_CONFLICT_GROUPS",
+  "semantic_receipt_sha256": "1ea631957fccc19fbf01b133e3d46670c39a02b07c5019479439d1ed3e8863d2",
+  "semantic_source_sha256": "3acfae5ed6686908073db5f9bc425f1f1a18142c3786504989e2ac89fa41ed7f",
+  "source_inventory_sha256": "3fd673cc7ee3102af2089e4e583b835ee0d3df1c0a4f088fc00694b1d3398863",
+  "source_unchanged": true,
+  "status": "COMPLETE",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout_sha256": "114fb261187e6ee81e6e039381bf61a10a842b2b0334f1ac182baa68f4d8071d",
+  "synthetic_checks": "PASS: equality, paired missing, differing numeric, missing versus number, differing text",
+  "verification_date": "2026-12-03"
+}

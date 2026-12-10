@@ -1,0 +1,575 @@
+{
+  "adopted_pilot_contract_sha256": "e7ab46b90dad9cd04199fe3bfcece16b8297ae458f43a9fbe6fea1091726bf7c",
+  "approved_pilot_policy": {
+    "labels": [
+      "Benign",
+      "BruteForce",
+      "DDoS",
+      "DoS",
+      "Scan/Recon",
+      "Web/App",
+      "Unknown"
+    ],
+    "limits": {
+      "benign_rejection": 0.1,
+      "benign_to_family": 0.02,
+      "known_attack_false_unknown": 0.1,
+      "known_false_unknown": 0.05,
+      "overall_rejection": 0.03
+    },
+    "minimum_support": 100,
+    "quantiles": 40,
+    "settings": [
+      [
+        0.01,
+        "min_family_recall"
+      ],
+      [
+        0.01,
+        "p10_family_recall"
+      ],
+      [
+        0.02,
+        "min_family_recall"
+      ],
+      [
+        0.02,
+        "p10_family_recall"
+      ]
+    ],
+    "taus": [
+      0.3,
+      0.5,
+      0.7
+    ],
+    "tolerance": 1e-12
+  },
+  "assignment_sources_sha256": {
+    "experiments/cicids_partition/CONTIGUOUS_ASSIGNMENT_SUCCESS.json": "9129d5d1b3e18f0b784d0ce23d9d55cb9dec7b6da8a78ba539c0c1b903f85fc7",
+    "experiments/cicids_partition/SEMANTIC_PREFLIGHT_SUCCESS.json": "1ea631957fccc19fbf01b133e3d46670c39a02b07c5019479439d1ed3e8863d2"
+  },
+  "assignments_sha256": {
+    "contiguous": {
+      "123": "7a119beff34fc5b461838d11fe60e6df0d9aafb7092f5e0e6b833fe3f6b32c82",
+      "124": "bea038a4b5ddd81421b885dab3f9ff2782d5214ee0ec855f79d0a54c562355e0",
+      "125": "6c787404a43a64a30b9c93278e69c1fccdcc3689d3a0f3d5accbfb27e03fc45d",
+      "126": "155dd44a9a76ed84996bd77799f88d82f3bc57cbac83f93067c2450759f4237e",
+      "127": "7f75b6eb2d1518c149f980dbb20440a382d967dc9d1aa8f30367070f9510cb0d"
+    },
+    "group-safe": {
+      "123": "44b48ca56a8240b938ebb5e02c93ab814c94f411a761f08d87403d4df3cc2c7a",
+      "124": "79ba80c9e8d692a84c5c35d8c1749c5a4503f7b876db3a49647b65956b1792c8",
+      "125": "49bb431d73d547c3f7ac65897636f48aa1e6028c46618e5bde52fcd628947a82",
+      "126": "65078db58ac170827df0613a38f262aac4c95405080b37a724e768884065f737",
+      "127": "51f13b423a99520ca8a3cf02f4ae441b4fae9b8f5a31d1c15eae2f06e587fd11"
+    }
+  },
+  "campaign_execution_authorized": false,
+  "construction_delta_order": [
+    "group-safe",
+    "contiguous"
+  ],
+  "date": "2026-12-04",
+  "expected_cells": [
+    {
+      "assignment_sha256": "7a119beff34fc5b461838d11fe60e6df0d9aafb7092f5e0e6b833fe3f6b32c82",
+      "construction": "contiguous",
+      "holdout": "Botnet",
+      "partition_seed": 123,
+      "pilot_informed": true
+    },
+    {
+      "assignment_sha256": "7a119beff34fc5b461838d11fe60e6df0d9aafb7092f5e0e6b833fe3f6b32c82",
+      "construction": "contiguous",
+      "holdout": "BruteForce",
+      "partition_seed": 123,
+      "pilot_informed": false
+    },
+    {
+      "assignment_sha256": "7a119beff34fc5b461838d11fe60e6df0d9aafb7092f5e0e6b833fe3f6b32c82",
+      "construction": "contiguous",
+      "holdout": "DDoS",
+      "partition_seed": 123,
+      "pilot_informed": false
+    },
+    {
+      "assignment_sha256": "7a119beff34fc5b461838d11fe60e6df0d9aafb7092f5e0e6b833fe3f6b32c82",
+      "construction": "contiguous",
+      "holdout": "DoS",
+      "partition_seed": 123,
+      "pilot_informed": false
+    },
+    {
+      "assignment_sha256": "7a119beff34fc5b461838d11fe60e6df0d9aafb7092f5e0e6b833fe3f6b32c82",
+      "construction": "contiguous",
+      "holdout": "Scan/Recon",
+      "partition_seed": 123,
+      "pilot_informed": false
+    },
+    {
+      "assignment_sha256": "7a119beff34fc5b461838d11fe60e6df0d9aafb7092f5e0e6b833fe3f6b32c82",
+      "construction": "contiguous",
+      "holdout": "Web/App",
+      "partition_seed": 123,
+      "pilot_informed": false
+    },
+    {
+      "assignment_sha256": "bea038a4b5ddd81421b885dab3f9ff2782d5214ee0ec855f79d0a54c562355e0",
+      "construction": "contiguous",
+      "holdout": "Botnet",
+      "partition_seed": 124,
+      "pilot_informed": false
+    },
+    {
+      "assignment_sha256": "bea038a4b5ddd81421b885dab3f9ff2782d5214ee0ec855f79d0a54c562355e0",
+      "construction": "contiguous",
+      "holdout": "BruteForce",
+      "partition_seed": 124,
+      "pilot_informed": false
+    },
+    {
+      "assignment_sha256": "bea038a4b5ddd81421b885dab3f9ff2782d5214ee0ec855f79d0a54c562355e0",
+      "construction": "contiguous",
+      "holdout": "DDoS",
+      "partition_seed": 124,
+      "pilot_informed": false
+    },
+    {
+      "assignment_sha256": "bea038a4b5ddd81421b885dab3f9ff2782d5214ee0ec855f79d0a54c562355e0",
+      "construction": "contiguous",
+      "holdout": "DoS",
+      "partition_seed": 124,
+      "pilot_informed": false
+    },
+    {
+      "assignment_sha256": "bea038a4b5ddd81421b885dab3f9ff2782d5214ee0ec855f79d0a54c562355e0",
+      "construction": "contiguous",
+      "holdout": "Scan/Recon",
+      "partition_seed": 124,
+      "pilot_informed": false
+    },
+    {
+      "assignment_sha256": "bea038a4b5ddd81421b885dab3f9ff2782d5214ee0ec855f79d0a54c562355e0",
+      "construction": "contiguous",
+      "holdout": "Web/App",
+      "partition_seed": 124,
+      "pilot_informed": false
+    },
+    {
+      "assignment_sha256": "6c787404a43a64a30b9c93278e69c1fccdcc3689d3a0f3d5accbfb27e03fc45d",
+      "construction": "contiguous",
+      "holdout": "Botnet",
+      "partition_seed": 125,
+      "pilot_informed": false
+    },
+    {
+      "assignment_sha256": "6c787404a43a64a30b9c93278e69c1fccdcc3689d3a0f3d5accbfb27e03fc45d",
+      "construction": "contiguous",
+      "holdout": "BruteForce",
+      "partition_seed": 125,
+      "pilot_informed": false
+    },
+    {
+      "assignment_sha256": "6c787404a43a64a30b9c93278e69c1fccdcc3689d3a0f3d5accbfb27e03fc45d",
+      "construction": "contiguous",
+      "holdout": "DDoS",
+      "partition_seed": 125,
+      "pilot_informed": false
+    },
+    {
+      "assignment_sha256": "6c787404a43a64a30b9c93278e69c1fccdcc3689d3a0f3d5accbfb27e03fc45d",
+      "construction": "contiguous",
+      "holdout": "DoS",
+      "partition_seed": 125,
+      "pilot_informed": false
+    },
+    {
+      "assignment_sha256": "6c787404a43a64a30b9c93278e69c1fccdcc3689d3a0f3d5accbfb27e03fc45d",
+      "construction": "contiguous",
+      "holdout": "Scan/Recon",
+      "partition_seed": 125,
+      "pilot_informed": false
+    },
+    {
+      "assignment_sha256": "6c787404a43a64a30b9c93278e69c1fccdcc3689d3a0f3d5accbfb27e03fc45d",
+      "construction": "contiguous",
+      "holdout": "Web/App",
+      "partition_seed": 125,
+      "pilot_informed": false
+    },
+    {
+      "assignment_sha256": "155dd44a9a76ed84996bd77799f88d82f3bc57cbac83f93067c2450759f4237e",
+      "construction": "contiguous",
+      "holdout": "Botnet",
+      "partition_seed": 126,
+      "pilot_informed": false
+    },
+    {
+      "assignment_sha256": "155dd44a9a76ed84996bd77799f88d82f3bc57cbac83f93067c2450759f4237e",
+      "construction": "contiguous",
+      "holdout": "BruteForce",
+      "partition_seed": 126,
+      "pilot_informed": false
+    },
+    {
+      "assignment_sha256": "155dd44a9a76ed84996bd77799f88d82f3bc57cbac83f93067c2450759f4237e",
+      "construction": "contiguous",
+      "holdout": "DDoS",
+      "partition_seed": 126,
+      "pilot_informed": false
+    },
+    {
+      "assignment_sha256": "155dd44a9a76ed84996bd77799f88d82f3bc57cbac83f93067c2450759f4237e",
+      "construction": "contiguous",
+      "holdout": "DoS",
+      "partition_seed": 126,
+      "pilot_informed": false
+    },
+    {
+      "assignment_sha256": "155dd44a9a76ed84996bd77799f88d82f3bc57cbac83f93067c2450759f4237e",
+      "construction": "contiguous",
+      "holdout": "Scan/Recon",
+      "partition_seed": 126,
+      "pilot_informed": false
+    },
+    {
+      "assignment_sha256": "155dd44a9a76ed84996bd77799f88d82f3bc57cbac83f93067c2450759f4237e",
+      "construction": "contiguous",
+      "holdout": "Web/App",
+      "partition_seed": 126,
+      "pilot_informed": false
+    },
+    {
+      "assignment_sha256": "7f75b6eb2d1518c149f980dbb20440a382d967dc9d1aa8f30367070f9510cb0d",
+      "construction": "contiguous",
+      "holdout": "Botnet",
+      "partition_seed": 127,
+      "pilot_informed": false
+    },
+    {
+      "assignment_sha256": "7f75b6eb2d1518c149f980dbb20440a382d967dc9d1aa8f30367070f9510cb0d",
+      "construction": "contiguous",
+      "holdout": "BruteForce",
+      "partition_seed": 127,
+      "pilot_informed": false
+    },
+    {
+      "assignment_sha256": "7f75b6eb2d1518c149f980dbb20440a382d967dc9d1aa8f30367070f9510cb0d",
+      "construction": "contiguous",
+      "holdout": "DDoS",
+      "partition_seed": 127,
+      "pilot_informed": false
+    },
+    {
+      "assignment_sha256": "7f75b6eb2d1518c149f980dbb20440a382d967dc9d1aa8f30367070f9510cb0d",
+      "construction": "contiguous",
+      "holdout": "DoS",
+      "partition_seed": 127,
+      "pilot_informed": false
+    },
+    {
+      "assignment_sha256": "7f75b6eb2d1518c149f980dbb20440a382d967dc9d1aa8f30367070f9510cb0d",
+      "construction": "contiguous",
+      "holdout": "Scan/Recon",
+      "partition_seed": 127,
+      "pilot_informed": false
+    },
+    {
+      "assignment_sha256": "7f75b6eb2d1518c149f980dbb20440a382d967dc9d1aa8f30367070f9510cb0d",
+      "construction": "contiguous",
+      "holdout": "Web/App",
+      "partition_seed": 127,
+      "pilot_informed": false
+    },
+    {
+      "assignment_sha256": "44b48ca56a8240b938ebb5e02c93ab814c94f411a761f08d87403d4df3cc2c7a",
+      "construction": "group-safe",
+      "holdout": "Botnet",
+      "partition_seed": 123,
+      "pilot_informed": true
+    },
+    {
+      "assignment_sha256": "44b48ca56a8240b938ebb5e02c93ab814c94f411a761f08d87403d4df3cc2c7a",
+      "construction": "group-safe",
+      "holdout": "BruteForce",
+      "partition_seed": 123,
+      "pilot_informed": false
+    },
+    {
+      "assignment_sha256": "44b48ca56a8240b938ebb5e02c93ab814c94f411a761f08d87403d4df3cc2c7a",
+      "construction": "group-safe",
+      "holdout": "DDoS",
+      "partition_seed": 123,
+      "pilot_informed": false
+    },
+    {
+      "assignment_sha256": "44b48ca56a8240b938ebb5e02c93ab814c94f411a761f08d87403d4df3cc2c7a",
+      "construction": "group-safe",
+      "holdout": "DoS",
+      "partition_seed": 123,
+      "pilot_informed": false
+    },
+    {
+      "assignment_sha256": "44b48ca56a8240b938ebb5e02c93ab814c94f411a761f08d87403d4df3cc2c7a",
+      "construction": "group-safe",
+      "holdout": "Scan/Recon",
+      "partition_seed": 123,
+      "pilot_informed": false
+    },
+    {
+      "assignment_sha256": "44b48ca56a8240b938ebb5e02c93ab814c94f411a761f08d87403d4df3cc2c7a",
+      "construction": "group-safe",
+      "holdout": "Web/App",
+      "partition_seed": 123,
+      "pilot_informed": false
+    },
+    {
+      "assignment_sha256": "79ba80c9e8d692a84c5c35d8c1749c5a4503f7b876db3a49647b65956b1792c8",
+      "construction": "group-safe",
+      "holdout": "Botnet",
+      "partition_seed": 124,
+      "pilot_informed": false
+    },
+    {
+      "assignment_sha256": "79ba80c9e8d692a84c5c35d8c1749c5a4503f7b876db3a49647b65956b1792c8",
+      "construction": "group-safe",
+      "holdout": "BruteForce",
+      "partition_seed": 124,
+      "pilot_informed": false
+    },
+    {
+      "assignment_sha256": "79ba80c9e8d692a84c5c35d8c1749c5a4503f7b876db3a49647b65956b1792c8",
+      "construction": "group-safe",
+      "holdout": "DDoS",
+      "partition_seed": 124,
+      "pilot_informed": false
+    },
+    {
+      "assignment_sha256": "79ba80c9e8d692a84c5c35d8c1749c5a4503f7b876db3a49647b65956b1792c8",
+      "construction": "group-safe",
+      "holdout": "DoS",
+      "partition_seed": 124,
+      "pilot_informed": false
+    },
+    {
+      "assignment_sha256": "79ba80c9e8d692a84c5c35d8c1749c5a4503f7b876db3a49647b65956b1792c8",
+      "construction": "group-safe",
+      "holdout": "Scan/Recon",
+      "partition_seed": 124,
+      "pilot_informed": false
+    },
+    {
+      "assignment_sha256": "79ba80c9e8d692a84c5c35d8c1749c5a4503f7b876db3a49647b65956b1792c8",
+      "construction": "group-safe",
+      "holdout": "Web/App",
+      "partition_seed": 124,
+      "pilot_informed": false
+    },
+    {
+      "assignment_sha256": "49bb431d73d547c3f7ac65897636f48aa1e6028c46618e5bde52fcd628947a82",
+      "construction": "group-safe",
+      "holdout": "Botnet",
+      "partition_seed": 125,
+      "pilot_informed": false
+    },
+    {
+      "assignment_sha256": "49bb431d73d547c3f7ac65897636f48aa1e6028c46618e5bde52fcd628947a82",
+      "construction": "group-safe",
+      "holdout": "BruteForce",
+      "partition_seed": 125,
+      "pilot_informed": false
+    },
+    {
+      "assignment_sha256": "49bb431d73d547c3f7ac65897636f48aa1e6028c46618e5bde52fcd628947a82",
+      "construction": "group-safe",
+      "holdout": "DDoS",
+      "partition_seed": 125,
+      "pilot_informed": false
+    },
+    {
+      "assignment_sha256": "49bb431d73d547c3f7ac65897636f48aa1e6028c46618e5bde52fcd628947a82",
+      "construction": "group-safe",
+      "holdout": "DoS",
+      "partition_seed": 125,
+      "pilot_informed": false
+    },
+    {
+      "assignment_sha256": "49bb431d73d547c3f7ac65897636f48aa1e6028c46618e5bde52fcd628947a82",
+      "construction": "group-safe",
+      "holdout": "Scan/Recon",
+      "partition_seed": 125,
+      "pilot_informed": false
+    },
+    {
+      "assignment_sha256": "49bb431d73d547c3f7ac65897636f48aa1e6028c46618e5bde52fcd628947a82",
+      "construction": "group-safe",
+      "holdout": "Web/App",
+      "partition_seed": 125,
+      "pilot_informed": false
+    },
+    {
+      "assignment_sha256": "65078db58ac170827df0613a38f262aac4c95405080b37a724e768884065f737",
+      "construction": "group-safe",
+      "holdout": "Botnet",
+      "partition_seed": 126,
+      "pilot_informed": false
+    },
+    {
+      "assignment_sha256": "65078db58ac170827df0613a38f262aac4c95405080b37a724e768884065f737",
+      "construction": "group-safe",
+      "holdout": "BruteForce",
+      "partition_seed": 126,
+      "pilot_informed": false
+    },
+    {
+      "assignment_sha256": "65078db58ac170827df0613a38f262aac4c95405080b37a724e768884065f737",
+      "construction": "group-safe",
+      "holdout": "DDoS",
+      "partition_seed": 126,
+      "pilot_informed": false
+    },
+    {
+      "assignment_sha256": "65078db58ac170827df0613a38f262aac4c95405080b37a724e768884065f737",
+      "construction": "group-safe",
+      "holdout": "DoS",
+      "partition_seed": 126,
+      "pilot_informed": false
+    },
+    {
+      "assignment_sha256": "65078db58ac170827df0613a38f262aac4c95405080b37a724e768884065f737",
+      "construction": "group-safe",
+      "holdout": "Scan/Recon",
+      "partition_seed": 126,
+      "pilot_informed": false
+    },
+    {
+      "assignment_sha256": "65078db58ac170827df0613a38f262aac4c95405080b37a724e768884065f737",
+      "construction": "group-safe",
+      "holdout": "Web/App",
+      "partition_seed": 126,
+      "pilot_informed": false
+    },
+    {
+      "assignment_sha256": "51f13b423a99520ca8a3cf02f4ae441b4fae9b8f5a31d1c15eae2f06e587fd11",
+      "construction": "group-safe",
+      "holdout": "Botnet",
+      "partition_seed": 127,
+      "pilot_informed": false
+    },
+    {
+      "assignment_sha256": "51f13b423a99520ca8a3cf02f4ae441b4fae9b8f5a31d1c15eae2f06e587fd11",
+      "construction": "group-safe",
+      "holdout": "BruteForce",
+      "partition_seed": 127,
+      "pilot_informed": false
+    },
+    {
+      "assignment_sha256": "51f13b423a99520ca8a3cf02f4ae441b4fae9b8f5a31d1c15eae2f06e587fd11",
+      "construction": "group-safe",
+      "holdout": "DDoS",
+      "partition_seed": 127,
+      "pilot_informed": false
+    },
+    {
+      "assignment_sha256": "51f13b423a99520ca8a3cf02f4ae441b4fae9b8f5a31d1c15eae2f06e587fd11",
+      "construction": "group-safe",
+      "holdout": "DoS",
+      "partition_seed": 127,
+      "pilot_informed": false
+    },
+    {
+      "assignment_sha256": "51f13b423a99520ca8a3cf02f4ae441b4fae9b8f5a31d1c15eae2f06e587fd11",
+      "construction": "group-safe",
+      "holdout": "Scan/Recon",
+      "partition_seed": 127,
+      "pilot_informed": false
+    },
+    {
+      "assignment_sha256": "51f13b423a99520ca8a3cf02f4ae441b4fae9b8f5a31d1c15eae2f06e587fd11",
+      "construction": "group-safe",
+      "holdout": "Web/App",
+      "partition_seed": 127,
+      "pilot_informed": false
+    }
+  ],
+  "holdouts": [
+    "Botnet",
+    "BruteForce",
+    "DDoS",
+    "DoS",
+    "Scan/Recon",
+    "Web/App"
+  ],
+  "inferential_scope": "finite-grid descriptive only; no repeated-source/paired-observation inference",
+  "label_axis": [
+    "Benign",
+    "remaining five attacks in frozen taxonomy order",
+    "Unknown"
+  ],
+  "minimum_family_support_each_split_for_partition": 200,
+  "model_seeds": {
+    "stage1": 123,
+    "stage2": 133
+  },
+  "ordering": "descending exact UDR with shared tied ranks; all-six rank requires all-six estimable",
+  "overall_p3_frozen": false,
+  "partition_seeds": [
+    123,
+    124,
+    125,
+    126,
+    127
+  ],
+  "pilot_definition_sha256": "40c1ef7d56efe86bea16b6d6bfcac42aaa83fc99f163dc1f3f3ae09864c7b97b",
+  "preprocessing": "Review-protocol 83 input columns, full eligible TRAIN, transform independently by cell",
+  "primary_metric": "true holdout rows predicted Unknown / true holdout rows",
+  "protocol_path": "docs/RECKONING_C04_CAMPAIGN_PROTOCOL.md",
+  "protocol_sha256": "48ebd6412346828933652d6b27e4e6fbbf8cba6ac548f8fb5e11eda4d5905a1b",
+  "resolved_rf_parameters": [
+    {
+      "bootstrap": true,
+      "ccp_alpha": 0.0,
+      "class_weight": "balanced_subsample",
+      "criterion": "gini",
+      "max_depth": null,
+      "max_features": "sqrt",
+      "max_leaf_nodes": null,
+      "max_samples": null,
+      "min_impurity_decrease": 0.0,
+      "min_samples_leaf": 1,
+      "min_samples_split": 2,
+      "min_weight_fraction_leaf": 0.0,
+      "monotonic_cst": null,
+      "n_estimators": 300,
+      "n_jobs": 2,
+      "oob_score": false,
+      "random_state": 123,
+      "verbose": 0,
+      "warm_start": false
+    },
+    {
+      "bootstrap": true,
+      "ccp_alpha": 0.0,
+      "class_weight": null,
+      "criterion": "gini",
+      "max_depth": null,
+      "max_features": "sqrt",
+      "max_leaf_nodes": null,
+      "max_samples": null,
+      "min_impurity_decrease": 0.0,
+      "min_samples_leaf": 1,
+      "min_samples_split": 2,
+      "min_weight_fraction_leaf": 0.0,
+      "monotonic_cst": null,
+      "n_estimators": 300,
+      "n_jobs": 2,
+      "oob_score": false,
+      "random_state": 133,
+      "verbose": 0,
+      "warm_start": false
+    }
+  ],
+  "rows": "Complete eligible TRAIN and complete assigned validation/test partitions",
+  "scope": "C04_REPEATED_CICIDS2017_PARTITIONS",
+  "status": "SCIENTIFIC_SPEC_FROZEN_BEFORE_PILOT_TEST"
+}

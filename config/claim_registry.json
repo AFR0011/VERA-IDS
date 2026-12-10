@@ -78,7 +78,11 @@
       "practical_margin": null,
       "uncertainty_spec": null,
       "multiplicity_family": null,
-      "evidence_paths": [],
+      "evidence_paths": [
+        "config/c04_atomic_claim_registry.json",
+        "docs/RECKONING_C04_METHODS_AND_RESULTS.md",
+        "outputs/evidence/c04_frozen_campaign.json"
+      ],
       "definition_status": "provisional"
     },
     {

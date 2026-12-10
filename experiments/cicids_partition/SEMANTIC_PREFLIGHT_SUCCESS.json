@@ -1,0 +1,1301 @@
+{
+  "all_numeric_holdout_cells_pass": true,
+  "audit_script_sha256": "3acfae5ed6686908073db5f9bc425f1f1a18142c3786504989e2ac89fa41ed7f",
+  "checked_numeric_holdout_cells": 30,
+  "computed_hash_collision_free": "NOT_VERIFIED",
+  "conflicting_feature_hash_groups": 14,
+  "conflicting_group_rows": 217,
+  "conflicting_groups": [
+    {
+      "family_counts": {
+        "Benign": 1,
+        "Scan/Recon": 1
+      },
+      "group_id": "G01",
+      "rows": 2,
+      "split_by_seed": {
+        "123": "test",
+        "124": "train",
+        "125": "train",
+        "126": "test",
+        "127": "val"
+      }
+    },
+    {
+      "family_counts": {
+        "Benign": 1,
+        "Scan/Recon": 3
+      },
+      "group_id": "G02",
+      "rows": 4,
+      "split_by_seed": {
+        "123": "train",
+        "124": "test",
+        "125": "train",
+        "126": "test",
+        "127": "train"
+      }
+    },
+    {
+      "family_counts": {
+        "Benign": 1,
+        "Scan/Recon": 64
+      },
+      "group_id": "G03",
+      "rows": 65,
+      "split_by_seed": {
+        "123": "train",
+        "124": "train",
+        "125": "train",
+        "126": "train",
+        "127": "val"
+      }
+    },
+    {
+      "family_counts": {
+        "Benign": 1,
+        "Scan/Recon": 1
+      },
+      "group_id": "G04",
+      "rows": 2,
+      "split_by_seed": {
+        "123": "train",
+        "124": "train",
+        "125": "train",
+        "126": "train",
+        "127": "train"
+      }
+    },
+    {
+      "family_counts": {
+        "Benign": 1,
+        "Scan/Recon": 43
+      },
+      "group_id": "G05",
+      "rows": 44,
+      "split_by_seed": {
+        "123": "train",
+        "124": "train",
+        "125": "val",
+        "126": "train",
+        "127": "test"
+      }
+    },
+    {
+      "family_counts": {
+        "Benign": 1,
+        "Scan/Recon": 18
+      },
+      "group_id": "G06",
+      "rows": 19,
+      "split_by_seed": {
+        "123": "train",
+        "124": "train",
+        "125": "train",
+        "126": "val",
+        "127": "train"
+      }
+    },
+    {
+      "family_counts": {
+        "Benign": 1,
+        "Scan/Recon": 4
+      },
+      "group_id": "G07",
+      "rows": 5,
+      "split_by_seed": {
+        "123": "val",
+        "124": "train",
+        "125": "val",
+        "126": "train",
+        "127": "train"
+      }
+    },
+    {
+      "family_counts": {
+        "Benign": 1,
+        "Scan/Recon": 23
+      },
+      "group_id": "G08",
+      "rows": 24,
+      "split_by_seed": {
+        "123": "test",
+        "124": "val",
+        "125": "train",
+        "126": "val",
+        "127": "train"
+      }
+    },
+    {
+      "family_counts": {
+        "Benign": 1,
+        "Scan/Recon": 10
+      },
+      "group_id": "G09",
+      "rows": 11,
+      "split_by_seed": {
+        "123": "test",
+        "124": "train",
+        "125": "val",
+        "126": "test",
+        "127": "train"
+      }
+    },
+    {
+      "family_counts": {
+        "Benign": 1,
+        "Scan/Recon": 3
+      },
+      "group_id": "G10",
+      "rows": 4,
+      "split_by_seed": {
+        "123": "train",
+        "124": "test",
+        "125": "val",
+        "126": "train",
+        "127": "test"
+      }
+    },
+    {
+      "family_counts": {
+        "Benign": 1,
+        "Scan/Recon": 25
+      },
+      "group_id": "G11",
+      "rows": 26,
+      "split_by_seed": {
+        "123": "test",
+        "124": "train",
+        "125": "test",
+        "126": "train",
+        "127": "test"
+      }
+    },
+    {
+      "family_counts": {
+        "Benign": 1,
+        "Scan/Recon": 2
+      },
+      "group_id": "G12",
+      "rows": 3,
+      "split_by_seed": {
+        "123": "train",
+        "124": "train",
+        "125": "val",
+        "126": "val",
+        "127": "train"
+      }
+    },
+    {
+      "family_counts": {
+        "Benign": 1,
+        "Scan/Recon": 4
+      },
+      "group_id": "G13",
+      "rows": 5,
+      "split_by_seed": {
+        "123": "train",
+        "124": "test",
+        "125": "train",
+        "126": "train",
+        "127": "val"
+      }
+    },
+    {
+      "family_counts": {
+        "Benign": 2,
+        "Scan/Recon": 1
+      },
+      "group_id": "G14",
+      "rows": 3,
+      "split_by_seed": {
+        "123": "train",
+        "124": "val",
+        "125": "test",
+        "126": "train",
+        "127": "val"
+      }
+    }
+  ],
+  "conflicting_row_family_totals": {
+    "Benign": 15,
+    "Scan/Recon": 202
+  },
+  "cross_split_hash_identity": "DISJOINT_BY_GENERATOR_ASSIGNMENT; NO_NEW_MATERIALIZED_SPLITS_AUDITED",
+  "dataset": "CICIDS2017",
+  "effective_resource_policy": {
+    "authorization": "User removed available-RAM requirements earlier in this chat",
+    "available_host_ram": "TELEMETRY_ONLY",
+    "max_worker_rss": 4294967296,
+    "seconds": 900
+  },
+  "elapsed_seconds": 92.97,
+  "eligibility_for_full_campaign": "NOT_ESTABLISHED",
+  "historical_engine_semantics": {
+    "engine_sha256": "ccee9350988401db7b4773e91e11c33cc45b63ee9fc7622445e2d720830b354a",
+    "future_runtime_configuration_checked": false,
+    "policy_changes_authorized": false,
+    "stage1_historical_default_excludes_holdout": false,
+    "stage1_holdout_exclusion_optional": true,
+    "stage2_holdout_attack_rows_excluded_by_engine": true,
+    "stage2_validation_known_only_by_engine": true,
+    "support_config_sha256": "b511308ebb00d60b2bd437b912d08816bd24ea13f7aa7a7e5b78e52cff3f7a79"
+  },
+  "historical_generator_sha256": "88c3091f14997f7cfc059d415284b00fcaf49b131ae859a7a1155b7136646e3d",
+  "holdout_families": [
+    "Botnet",
+    "BruteForce",
+    "DDoS",
+    "DoS",
+    "Scan/Recon",
+    "Web/App"
+  ],
+  "independent_verification": {
+    "all_30_support_cells": true,
+    "all_conflict_exposures_recomputed": true,
+    "source_inventory_rechecked": true
+  },
+  "launcher_sha256": "b6b5f0d3e34a4a3fe1fdde10025286e99db61214285f51e0fbda334147f1319a",
+  "launcher_telemetry": {
+    "minimum_available_host_ram": 1717395456,
+    "source_hashes_unchanged": true,
+    "wall_seconds": 93.73399999993853
+  },
+  "near_duplicate_proxies_label_truth": "NOT_ASSESSED",
+  "peak_worker_rss_bytes": 1132908544,
+  "per_seed": [
+    {
+      "all_six_loao_holdouts_numeric_support": true,
+      "assignment_sha256": "44b48ca56a8240b938ebb5e02c93ab814c94f411a761f08d87403d4df3cc2c7a",
+      "conflicted_group_split_counts": {
+        "test": 4,
+        "train": 9,
+        "val": 1
+      },
+      "holdouts": [
+        {
+          "actual_stage2_training_observation": "NOT_MEASURED",
+          "benign_test_rows": 316297,
+          "benign_validation_rows": 316211,
+          "conflicted_hash_exposure": {
+            "test_heldout_rows_in_multilabel_groups": 0,
+            "train_heldout_rows_with_retained_stage1_known_twins_if_strict": 0,
+            "train_heldout_rows_with_retained_stage2_attack_twins": 0,
+            "train_multilabel_groups_with_heldout": 0,
+            "val_heldout_rows_in_multilabel_groups": 0
+          },
+          "failures": [],
+          "heldout_family": "Botnet",
+          "known_attack_families_after_holdout": 5,
+          "minimum_known_family_support_after_holdout": 200,
+          "stage2_unknown_train_rows_if_engine_filter_applied": 0,
+          "status": "NUMERIC_SUPPORT_PASS",
+          "unknown_test_rows": 948,
+          "unknown_train_rows_in_pre_filter_partition": 2927,
+          "unknown_validation_rows": 928
+        },
+        {
+          "actual_stage2_training_observation": "NOT_MEASURED",
+          "benign_test_rows": 316297,
+          "benign_validation_rows": 316211,
+          "conflicted_hash_exposure": {
+            "test_heldout_rows_in_multilabel_groups": 0,
+            "train_heldout_rows_with_retained_stage1_known_twins_if_strict": 0,
+            "train_heldout_rows_with_retained_stage2_attack_twins": 0,
+            "train_multilabel_groups_with_heldout": 0,
+            "val_heldout_rows_in_multilabel_groups": 0
+          },
+          "failures": [],
+          "heldout_family": "BruteForce",
+          "known_attack_families_after_holdout": 5,
+          "minimum_known_family_support_after_holdout": 200,
+          "stage2_unknown_train_rows_if_engine_filter_applied": 0,
+          "status": "NUMERIC_SUPPORT_PASS",
+          "unknown_test_rows": 1737,
+          "unknown_train_rows_in_pre_filter_partition": 4988,
+          "unknown_validation_rows": 1612
+        },
+        {
+          "actual_stage2_training_observation": "NOT_MEASURED",
+          "benign_test_rows": 316297,
+          "benign_validation_rows": 316211,
+          "conflicted_hash_exposure": {
+            "test_heldout_rows_in_multilabel_groups": 0,
+            "train_heldout_rows_with_retained_stage1_known_twins_if_strict": 0,
+            "train_heldout_rows_with_retained_stage2_attack_twins": 0,
+            "train_multilabel_groups_with_heldout": 0,
+            "val_heldout_rows_in_multilabel_groups": 0
+          },
+          "failures": [],
+          "heldout_family": "DDoS",
+          "known_attack_families_after_holdout": 5,
+          "minimum_known_family_support_after_holdout": 200,
+          "stage2_unknown_train_rows_if_engine_filter_applied": 0,
+          "status": "NUMERIC_SUPPORT_PASS",
+          "unknown_test_rows": 18852,
+          "unknown_train_rows_in_pre_filter_partition": 57369,
+          "unknown_validation_rows": 18923
+        },
+        {
+          "actual_stage2_training_observation": "NOT_MEASURED",
+          "benign_test_rows": 316297,
+          "benign_validation_rows": 316211,
+          "conflicted_hash_exposure": {
+            "test_heldout_rows_in_multilabel_groups": 0,
+            "train_heldout_rows_with_retained_stage1_known_twins_if_strict": 0,
+            "train_heldout_rows_with_retained_stage2_attack_twins": 0,
+            "train_multilabel_groups_with_heldout": 0,
+            "val_heldout_rows_in_multilabel_groups": 0
+          },
+          "failures": [],
+          "heldout_family": "DoS",
+          "known_attack_families_after_holdout": 5,
+          "minimum_known_family_support_after_holdout": 200,
+          "stage2_unknown_train_rows_if_engine_filter_applied": 0,
+          "status": "NUMERIC_SUPPORT_PASS",
+          "unknown_test_rows": 35758,
+          "unknown_train_rows_in_pre_filter_partition": 106215,
+          "unknown_validation_rows": 35537
+        },
+        {
+          "actual_stage2_training_observation": "NOT_MEASURED",
+          "benign_test_rows": 316297,
+          "benign_validation_rows": 316211,
+          "conflicted_hash_exposure": {
+            "test_heldout_rows_in_multilabel_groups": 59,
+            "train_heldout_rows_with_retained_stage1_known_twins_if_strict": 139,
+            "train_heldout_rows_with_retained_stage2_attack_twins": 0,
+            "train_multilabel_groups_with_heldout": 9,
+            "val_heldout_rows_in_multilabel_groups": 4
+          },
+          "failures": [],
+          "heldout_family": "Scan/Recon",
+          "known_attack_families_after_holdout": 5,
+          "minimum_known_family_support_after_holdout": 200,
+          "stage2_unknown_train_rows_if_engine_filter_applied": 0,
+          "status": "NUMERIC_SUPPORT_PASS",
+          "unknown_test_rows": 59680,
+          "unknown_train_rows_in_pre_filter_partition": 132364,
+          "unknown_validation_rows": 38789
+        },
+        {
+          "actual_stage2_training_observation": "NOT_MEASURED",
+          "benign_test_rows": 316297,
+          "benign_validation_rows": 316211,
+          "conflicted_hash_exposure": {
+            "test_heldout_rows_in_multilabel_groups": 0,
+            "train_heldout_rows_with_retained_stage1_known_twins_if_strict": 0,
+            "train_heldout_rows_with_retained_stage2_attack_twins": 0,
+            "train_multilabel_groups_with_heldout": 0,
+            "val_heldout_rows_in_multilabel_groups": 0
+          },
+          "failures": [],
+          "heldout_family": "Web/App",
+          "known_attack_families_after_holdout": 5,
+          "minimum_known_family_support_after_holdout": 928,
+          "stage2_unknown_train_rows_if_engine_filter_applied": 0,
+          "status": "NUMERIC_SUPPORT_PASS",
+          "unknown_test_rows": 200,
+          "unknown_train_rows_in_pre_filter_partition": 291,
+          "unknown_validation_rows": 200
+        }
+      ],
+      "seed": 123,
+      "split_rows": {
+        "test": 433472,
+        "train": 1254207,
+        "val": 412200
+      }
+    },
+    {
+      "all_six_loao_holdouts_numeric_support": true,
+      "assignment_sha256": "79ba80c9e8d692a84c5c35d8c1749c5a4503f7b876db3a49647b65956b1792c8",
+      "conflicted_group_split_counts": {
+        "test": 3,
+        "train": 9,
+        "val": 2
+      },
+      "holdouts": [
+        {
+          "actual_stage2_training_observation": "NOT_MEASURED",
+          "benign_test_rows": 317751,
+          "benign_validation_rows": 315264,
+          "conflicted_hash_exposure": {
+            "test_heldout_rows_in_multilabel_groups": 0,
+            "train_heldout_rows_with_retained_stage1_known_twins_if_strict": 0,
+            "train_heldout_rows_with_retained_stage2_attack_twins": 0,
+            "train_multilabel_groups_with_heldout": 0,
+            "val_heldout_rows_in_multilabel_groups": 0
+          },
+          "failures": [],
+          "heldout_family": "Botnet",
+          "known_attack_families_after_holdout": 5,
+          "minimum_known_family_support_after_holdout": 200,
+          "stage2_unknown_train_rows_if_engine_filter_applied": 0,
+          "status": "NUMERIC_SUPPORT_PASS",
+          "unknown_test_rows": 1099,
+          "unknown_train_rows_in_pre_filter_partition": 2793,
+          "unknown_validation_rows": 911
+        },
+        {
+          "actual_stage2_training_observation": "NOT_MEASURED",
+          "benign_test_rows": 317751,
+          "benign_validation_rows": 315264,
+          "conflicted_hash_exposure": {
+            "test_heldout_rows_in_multilabel_groups": 0,
+            "train_heldout_rows_with_retained_stage1_known_twins_if_strict": 0,
+            "train_heldout_rows_with_retained_stage2_attack_twins": 0,
+            "train_multilabel_groups_with_heldout": 0,
+            "val_heldout_rows_in_multilabel_groups": 0
+          },
+          "failures": [],
+          "heldout_family": "BruteForce",
+          "known_attack_families_after_holdout": 5,
+          "minimum_known_family_support_after_holdout": 200,
+          "stage2_unknown_train_rows_if_engine_filter_applied": 0,
+          "status": "NUMERIC_SUPPORT_PASS",
+          "unknown_test_rows": 1711,
+          "unknown_train_rows_in_pre_filter_partition": 5007,
+          "unknown_validation_rows": 1619
+        },
+        {
+          "actual_stage2_training_observation": "NOT_MEASURED",
+          "benign_test_rows": 317751,
+          "benign_validation_rows": 315264,
+          "conflicted_hash_exposure": {
+            "test_heldout_rows_in_multilabel_groups": 0,
+            "train_heldout_rows_with_retained_stage1_known_twins_if_strict": 0,
+            "train_heldout_rows_with_retained_stage2_attack_twins": 0,
+            "train_multilabel_groups_with_heldout": 0,
+            "val_heldout_rows_in_multilabel_groups": 0
+          },
+          "failures": [],
+          "heldout_family": "DDoS",
+          "known_attack_families_after_holdout": 5,
+          "minimum_known_family_support_after_holdout": 200,
+          "stage2_unknown_train_rows_if_engine_filter_applied": 0,
+          "status": "NUMERIC_SUPPORT_PASS",
+          "unknown_test_rows": 19477,
+          "unknown_train_rows_in_pre_filter_partition": 56746,
+          "unknown_validation_rows": 18921
+        },
+        {
+          "actual_stage2_training_observation": "NOT_MEASURED",
+          "benign_test_rows": 317751,
+          "benign_validation_rows": 315264,
+          "conflicted_hash_exposure": {
+            "test_heldout_rows_in_multilabel_groups": 0,
+            "train_heldout_rows_with_retained_stage1_known_twins_if_strict": 0,
+            "train_heldout_rows_with_retained_stage2_attack_twins": 0,
+            "train_multilabel_groups_with_heldout": 0,
+            "val_heldout_rows_in_multilabel_groups": 0
+          },
+          "failures": [],
+          "heldout_family": "DoS",
+          "known_attack_families_after_holdout": 5,
+          "minimum_known_family_support_after_holdout": 200,
+          "stage2_unknown_train_rows_if_engine_filter_applied": 0,
+          "status": "NUMERIC_SUPPORT_PASS",
+          "unknown_test_rows": 35357,
+          "unknown_train_rows_in_pre_filter_partition": 106703,
+          "unknown_validation_rows": 35450
+        },
+        {
+          "actual_stage2_training_observation": "NOT_MEASURED",
+          "benign_test_rows": 317751,
+          "benign_validation_rows": 315264,
+          "conflicted_hash_exposure": {
+            "test_heldout_rows_in_multilabel_groups": 10,
+            "train_heldout_rows_with_retained_stage1_known_twins_if_strict": 168,
+            "train_heldout_rows_with_retained_stage2_attack_twins": 0,
+            "train_multilabel_groups_with_heldout": 9,
+            "val_heldout_rows_in_multilabel_groups": 24
+          },
+          "failures": [],
+          "heldout_family": "Scan/Recon",
+          "known_attack_families_after_holdout": 5,
+          "minimum_known_family_support_after_holdout": 200,
+          "stage2_unknown_train_rows_if_engine_filter_applied": 0,
+          "status": "NUMERIC_SUPPORT_PASS",
+          "unknown_test_rows": 41300,
+          "unknown_train_rows_in_pre_filter_partition": 139668,
+          "unknown_validation_rows": 49865
+        },
+        {
+          "actual_stage2_training_observation": "NOT_MEASURED",
+          "benign_test_rows": 317751,
+          "benign_validation_rows": 315264,
+          "conflicted_hash_exposure": {
+            "test_heldout_rows_in_multilabel_groups": 0,
+            "train_heldout_rows_with_retained_stage1_known_twins_if_strict": 0,
+            "train_heldout_rows_with_retained_stage2_attack_twins": 0,
+            "train_multilabel_groups_with_heldout": 0,
+            "val_heldout_rows_in_multilabel_groups": 0
+          },
+          "failures": [],
+          "heldout_family": "Web/App",
+          "known_attack_families_after_holdout": 5,
+          "minimum_known_family_support_after_holdout": 911,
+          "stage2_unknown_train_rows_if_engine_filter_applied": 0,
+          "status": "NUMERIC_SUPPORT_PASS",
+          "unknown_test_rows": 200,
+          "unknown_train_rows_in_pre_filter_partition": 291,
+          "unknown_validation_rows": 200
+        }
+      ],
+      "seed": 124,
+      "split_rows": {
+        "test": 416895,
+        "train": 1260754,
+        "val": 422230
+      }
+    },
+    {
+      "all_six_loao_holdouts_numeric_support": true,
+      "assignment_sha256": "49bb431d73d547c3f7ac65897636f48aa1e6028c46618e5bde52fcd628947a82",
+      "conflicted_group_split_counts": {
+        "test": 2,
+        "train": 7,
+        "val": 5
+      },
+      "holdouts": [
+        {
+          "actual_stage2_training_observation": "NOT_MEASURED",
+          "benign_test_rows": 316401,
+          "benign_validation_rows": 316422,
+          "conflicted_hash_exposure": {
+            "test_heldout_rows_in_multilabel_groups": 0,
+            "train_heldout_rows_with_retained_stage1_known_twins_if_strict": 0,
+            "train_heldout_rows_with_retained_stage2_attack_twins": 0,
+            "train_multilabel_groups_with_heldout": 0,
+            "val_heldout_rows_in_multilabel_groups": 0
+          },
+          "failures": [],
+          "heldout_family": "Botnet",
+          "known_attack_families_after_holdout": 5,
+          "minimum_known_family_support_after_holdout": 200,
+          "stage2_unknown_train_rows_if_engine_filter_applied": 0,
+          "status": "NUMERIC_SUPPORT_PASS",
+          "unknown_test_rows": 1021,
+          "unknown_train_rows_in_pre_filter_partition": 2772,
+          "unknown_validation_rows": 1010
+        },
+        {
+          "actual_stage2_training_observation": "NOT_MEASURED",
+          "benign_test_rows": 316401,
+          "benign_validation_rows": 316422,
+          "conflicted_hash_exposure": {
+            "test_heldout_rows_in_multilabel_groups": 0,
+            "train_heldout_rows_with_retained_stage1_known_twins_if_strict": 0,
+            "train_heldout_rows_with_retained_stage2_attack_twins": 0,
+            "train_multilabel_groups_with_heldout": 0,
+            "val_heldout_rows_in_multilabel_groups": 0
+          },
+          "failures": [],
+          "heldout_family": "BruteForce",
+          "known_attack_families_after_holdout": 5,
+          "minimum_known_family_support_after_holdout": 200,
+          "stage2_unknown_train_rows_if_engine_filter_applied": 0,
+          "status": "NUMERIC_SUPPORT_PASS",
+          "unknown_test_rows": 1707,
+          "unknown_train_rows_in_pre_filter_partition": 4908,
+          "unknown_validation_rows": 1722
+        },
+        {
+          "actual_stage2_training_observation": "NOT_MEASURED",
+          "benign_test_rows": 316401,
+          "benign_validation_rows": 316422,
+          "conflicted_hash_exposure": {
+            "test_heldout_rows_in_multilabel_groups": 0,
+            "train_heldout_rows_with_retained_stage1_known_twins_if_strict": 0,
+            "train_heldout_rows_with_retained_stage2_attack_twins": 0,
+            "train_multilabel_groups_with_heldout": 0,
+            "val_heldout_rows_in_multilabel_groups": 0
+          },
+          "failures": [],
+          "heldout_family": "DDoS",
+          "known_attack_families_after_holdout": 5,
+          "minimum_known_family_support_after_holdout": 200,
+          "stage2_unknown_train_rows_if_engine_filter_applied": 0,
+          "status": "NUMERIC_SUPPORT_PASS",
+          "unknown_test_rows": 18798,
+          "unknown_train_rows_in_pre_filter_partition": 57314,
+          "unknown_validation_rows": 19032
+        },
+        {
+          "actual_stage2_training_observation": "NOT_MEASURED",
+          "benign_test_rows": 316401,
+          "benign_validation_rows": 316422,
+          "conflicted_hash_exposure": {
+            "test_heldout_rows_in_multilabel_groups": 0,
+            "train_heldout_rows_with_retained_stage1_known_twins_if_strict": 0,
+            "train_heldout_rows_with_retained_stage2_attack_twins": 0,
+            "train_multilabel_groups_with_heldout": 0,
+            "val_heldout_rows_in_multilabel_groups": 0
+          },
+          "failures": [],
+          "heldout_family": "DoS",
+          "known_attack_families_after_holdout": 5,
+          "minimum_known_family_support_after_holdout": 200,
+          "stage2_unknown_train_rows_if_engine_filter_applied": 0,
+          "status": "NUMERIC_SUPPORT_PASS",
+          "unknown_test_rows": 35395,
+          "unknown_train_rows_in_pre_filter_partition": 106649,
+          "unknown_validation_rows": 35466
+        },
+        {
+          "actual_stage2_training_observation": "NOT_MEASURED",
+          "benign_test_rows": 316401,
+          "benign_validation_rows": 316422,
+          "conflicted_hash_exposure": {
+            "test_heldout_rows_in_multilabel_groups": 26,
+            "train_heldout_rows_with_retained_stage1_known_twins_if_strict": 114,
+            "train_heldout_rows_with_retained_stage2_attack_twins": 0,
+            "train_multilabel_groups_with_heldout": 7,
+            "val_heldout_rows_in_multilabel_groups": 62
+          },
+          "failures": [],
+          "heldout_family": "Scan/Recon",
+          "known_attack_families_after_holdout": 5,
+          "minimum_known_family_support_after_holdout": 200,
+          "stage2_unknown_train_rows_if_engine_filter_applied": 0,
+          "status": "NUMERIC_SUPPORT_PASS",
+          "unknown_test_rows": 39546,
+          "unknown_train_rows_in_pre_filter_partition": 143619,
+          "unknown_validation_rows": 47668
+        },
+        {
+          "actual_stage2_training_observation": "NOT_MEASURED",
+          "benign_test_rows": 316401,
+          "benign_validation_rows": 316422,
+          "conflicted_hash_exposure": {
+            "test_heldout_rows_in_multilabel_groups": 0,
+            "train_heldout_rows_with_retained_stage1_known_twins_if_strict": 0,
+            "train_heldout_rows_with_retained_stage2_attack_twins": 0,
+            "train_multilabel_groups_with_heldout": 0,
+            "val_heldout_rows_in_multilabel_groups": 0
+          },
+          "failures": [],
+          "heldout_family": "Web/App",
+          "known_attack_families_after_holdout": 5,
+          "minimum_known_family_support_after_holdout": 1010,
+          "stage2_unknown_train_rows_if_engine_filter_applied": 0,
+          "status": "NUMERIC_SUPPORT_PASS",
+          "unknown_test_rows": 200,
+          "unknown_train_rows_in_pre_filter_partition": 291,
+          "unknown_validation_rows": 200
+        }
+      ],
+      "seed": 125,
+      "split_rows": {
+        "test": 413068,
+        "train": 1265291,
+        "val": 421520
+      }
+    },
+    {
+      "all_six_loao_holdouts_numeric_support": true,
+      "assignment_sha256": "65078db58ac170827df0613a38f262aac4c95405080b37a724e768884065f737",
+      "conflicted_group_split_counts": {
+        "test": 3,
+        "train": 8,
+        "val": 3
+      },
+      "holdouts": [
+        {
+          "actual_stage2_training_observation": "NOT_MEASURED",
+          "benign_test_rows": 317755,
+          "benign_validation_rows": 316580,
+          "conflicted_hash_exposure": {
+            "test_heldout_rows_in_multilabel_groups": 0,
+            "train_heldout_rows_with_retained_stage1_known_twins_if_strict": 0,
+            "train_heldout_rows_with_retained_stage2_attack_twins": 0,
+            "train_multilabel_groups_with_heldout": 0,
+            "val_heldout_rows_in_multilabel_groups": 0
+          },
+          "failures": [],
+          "heldout_family": "Botnet",
+          "known_attack_families_after_holdout": 5,
+          "minimum_known_family_support_after_holdout": 200,
+          "stage2_unknown_train_rows_if_engine_filter_applied": 0,
+          "status": "NUMERIC_SUPPORT_PASS",
+          "unknown_test_rows": 1010,
+          "unknown_train_rows_in_pre_filter_partition": 2872,
+          "unknown_validation_rows": 921
+        },
+        {
+          "actual_stage2_training_observation": "NOT_MEASURED",
+          "benign_test_rows": 317755,
+          "benign_validation_rows": 316580,
+          "conflicted_hash_exposure": {
+            "test_heldout_rows_in_multilabel_groups": 0,
+            "train_heldout_rows_with_retained_stage1_known_twins_if_strict": 0,
+            "train_heldout_rows_with_retained_stage2_attack_twins": 0,
+            "train_multilabel_groups_with_heldout": 0,
+            "val_heldout_rows_in_multilabel_groups": 0
+          },
+          "failures": [],
+          "heldout_family": "BruteForce",
+          "known_attack_families_after_holdout": 5,
+          "minimum_known_family_support_after_holdout": 200,
+          "stage2_unknown_train_rows_if_engine_filter_applied": 0,
+          "status": "NUMERIC_SUPPORT_PASS",
+          "unknown_test_rows": 1646,
+          "unknown_train_rows_in_pre_filter_partition": 4954,
+          "unknown_validation_rows": 1737
+        },
+        {
+          "actual_stage2_training_observation": "NOT_MEASURED",
+          "benign_test_rows": 317755,
+          "benign_validation_rows": 316580,
+          "conflicted_hash_exposure": {
+            "test_heldout_rows_in_multilabel_groups": 0,
+            "train_heldout_rows_with_retained_stage1_known_twins_if_strict": 0,
+            "train_heldout_rows_with_retained_stage2_attack_twins": 0,
+            "train_multilabel_groups_with_heldout": 0,
+            "val_heldout_rows_in_multilabel_groups": 0
+          },
+          "failures": [],
+          "heldout_family": "DDoS",
+          "known_attack_families_after_holdout": 5,
+          "minimum_known_family_support_after_holdout": 200,
+          "stage2_unknown_train_rows_if_engine_filter_applied": 0,
+          "status": "NUMERIC_SUPPORT_PASS",
+          "unknown_test_rows": 18829,
+          "unknown_train_rows_in_pre_filter_partition": 57251,
+          "unknown_validation_rows": 19064
+        },
+        {
+          "actual_stage2_training_observation": "NOT_MEASURED",
+          "benign_test_rows": 317755,
+          "benign_validation_rows": 316580,
+          "conflicted_hash_exposure": {
+            "test_heldout_rows_in_multilabel_groups": 0,
+            "train_heldout_rows_with_retained_stage1_known_twins_if_strict": 0,
+            "train_heldout_rows_with_retained_stage2_attack_twins": 0,
+            "train_multilabel_groups_with_heldout": 0,
+            "val_heldout_rows_in_multilabel_groups": 0
+          },
+          "failures": [],
+          "heldout_family": "DoS",
+          "known_attack_families_after_holdout": 5,
+          "minimum_known_family_support_after_holdout": 200,
+          "stage2_unknown_train_rows_if_engine_filter_applied": 0,
+          "status": "NUMERIC_SUPPORT_PASS",
+          "unknown_test_rows": 35743,
+          "unknown_train_rows_in_pre_filter_partition": 106435,
+          "unknown_validation_rows": 35332
+        },
+        {
+          "actual_stage2_training_observation": "NOT_MEASURED",
+          "benign_test_rows": 317755,
+          "benign_validation_rows": 316580,
+          "conflicted_hash_exposure": {
+            "test_heldout_rows_in_multilabel_groups": 14,
+            "train_heldout_rows_with_retained_stage1_known_twins_if_strict": 145,
+            "train_heldout_rows_with_retained_stage2_attack_twins": 0,
+            "train_multilabel_groups_with_heldout": 8,
+            "val_heldout_rows_in_multilabel_groups": 43
+          },
+          "failures": [],
+          "heldout_family": "Scan/Recon",
+          "known_attack_families_after_holdout": 5,
+          "minimum_known_family_support_after_holdout": 200,
+          "stage2_unknown_train_rows_if_engine_filter_applied": 0,
+          "status": "NUMERIC_SUPPORT_PASS",
+          "unknown_test_rows": 52416,
+          "unknown_train_rows_in_pre_filter_partition": 132966,
+          "unknown_validation_rows": 45451
+        },
+        {
+          "actual_stage2_training_observation": "NOT_MEASURED",
+          "benign_test_rows": 317755,
+          "benign_validation_rows": 316580,
+          "conflicted_hash_exposure": {
+            "test_heldout_rows_in_multilabel_groups": 0,
+            "train_heldout_rows_with_retained_stage1_known_twins_if_strict": 0,
+            "train_heldout_rows_with_retained_stage2_attack_twins": 0,
+            "train_multilabel_groups_with_heldout": 0,
+            "val_heldout_rows_in_multilabel_groups": 0
+          },
+          "failures": [],
+          "heldout_family": "Web/App",
+          "known_attack_families_after_holdout": 5,
+          "minimum_known_family_support_after_holdout": 921,
+          "stage2_unknown_train_rows_if_engine_filter_applied": 0,
+          "status": "NUMERIC_SUPPORT_PASS",
+          "unknown_test_rows": 200,
+          "unknown_train_rows_in_pre_filter_partition": 291,
+          "unknown_validation_rows": 200
+        }
+      ],
+      "seed": 126,
+      "split_rows": {
+        "test": 427599,
+        "train": 1252995,
+        "val": 419285
+      }
+    },
+    {
+      "all_six_loao_holdouts_numeric_support": true,
+      "assignment_sha256": "51f13b423a99520ca8a3cf02f4ae441b4fae9b8f5a31d1c15eae2f06e587fd11",
+      "conflicted_group_split_counts": {
+        "test": 3,
+        "train": 7,
+        "val": 4
+      },
+      "holdouts": [
+        {
+          "actual_stage2_training_observation": "NOT_MEASURED",
+          "benign_test_rows": 316413,
+          "benign_validation_rows": 316519,
+          "conflicted_hash_exposure": {
+            "test_heldout_rows_in_multilabel_groups": 0,
+            "train_heldout_rows_with_retained_stage1_known_twins_if_strict": 0,
+            "train_heldout_rows_with_retained_stage2_attack_twins": 0,
+            "train_multilabel_groups_with_heldout": 0,
+            "val_heldout_rows_in_multilabel_groups": 0
+          },
+          "failures": [],
+          "heldout_family": "Botnet",
+          "known_attack_families_after_holdout": 5,
+          "minimum_known_family_support_after_holdout": 200,
+          "stage2_unknown_train_rows_if_engine_filter_applied": 0,
+          "status": "NUMERIC_SUPPORT_PASS",
+          "unknown_test_rows": 894,
+          "unknown_train_rows_in_pre_filter_partition": 2978,
+          "unknown_validation_rows": 931
+        },
+        {
+          "actual_stage2_training_observation": "NOT_MEASURED",
+          "benign_test_rows": 316413,
+          "benign_validation_rows": 316519,
+          "conflicted_hash_exposure": {
+            "test_heldout_rows_in_multilabel_groups": 0,
+            "train_heldout_rows_with_retained_stage1_known_twins_if_strict": 0,
+            "train_heldout_rows_with_retained_stage2_attack_twins": 0,
+            "train_multilabel_groups_with_heldout": 0,
+            "val_heldout_rows_in_multilabel_groups": 0
+          },
+          "failures": [],
+          "heldout_family": "BruteForce",
+          "known_attack_families_after_holdout": 5,
+          "minimum_known_family_support_after_holdout": 200,
+          "stage2_unknown_train_rows_if_engine_filter_applied": 0,
+          "status": "NUMERIC_SUPPORT_PASS",
+          "unknown_test_rows": 1648,
+          "unknown_train_rows_in_pre_filter_partition": 5014,
+          "unknown_validation_rows": 1675
+        },
+        {
+          "actual_stage2_training_observation": "NOT_MEASURED",
+          "benign_test_rows": 316413,
+          "benign_validation_rows": 316519,
+          "conflicted_hash_exposure": {
+            "test_heldout_rows_in_multilabel_groups": 0,
+            "train_heldout_rows_with_retained_stage1_known_twins_if_strict": 0,
+            "train_heldout_rows_with_retained_stage2_attack_twins": 0,
+            "train_multilabel_groups_with_heldout": 0,
+            "val_heldout_rows_in_multilabel_groups": 0
+          },
+          "failures": [],
+          "heldout_family": "DDoS",
+          "known_attack_families_after_holdout": 5,
+          "minimum_known_family_support_after_holdout": 200,
+          "stage2_unknown_train_rows_if_engine_filter_applied": 0,
+          "status": "NUMERIC_SUPPORT_PASS",
+          "unknown_test_rows": 18979,
+          "unknown_train_rows_in_pre_filter_partition": 56965,
+          "unknown_validation_rows": 19200
+        },
+        {
+          "actual_stage2_training_observation": "NOT_MEASURED",
+          "benign_test_rows": 316413,
+          "benign_validation_rows": 316519,
+          "conflicted_hash_exposure": {
+            "test_heldout_rows_in_multilabel_groups": 0,
+            "train_heldout_rows_with_retained_stage1_known_twins_if_strict": 0,
+            "train_heldout_rows_with_retained_stage2_attack_twins": 0,
+            "train_multilabel_groups_with_heldout": 0,
+            "val_heldout_rows_in_multilabel_groups": 0
+          },
+          "failures": [],
+          "heldout_family": "DoS",
+          "known_attack_families_after_holdout": 5,
+          "minimum_known_family_support_after_holdout": 200,
+          "stage2_unknown_train_rows_if_engine_filter_applied": 0,
+          "status": "NUMERIC_SUPPORT_PASS",
+          "unknown_test_rows": 35649,
+          "unknown_train_rows_in_pre_filter_partition": 106274,
+          "unknown_validation_rows": 35587
+        },
+        {
+          "actual_stage2_training_observation": "NOT_MEASURED",
+          "benign_test_rows": 316413,
+          "benign_validation_rows": 316519,
+          "conflicted_hash_exposure": {
+            "test_heldout_rows_in_multilabel_groups": 71,
+            "train_heldout_rows_with_retained_stage1_known_twins_if_strict": 61,
+            "train_heldout_rows_with_retained_stage2_attack_twins": 0,
+            "train_multilabel_groups_with_heldout": 7,
+            "val_heldout_rows_in_multilabel_groups": 70
+          },
+          "failures": [],
+          "heldout_family": "Scan/Recon",
+          "known_attack_families_after_holdout": 5,
+          "minimum_known_family_support_after_holdout": 200,
+          "stage2_unknown_train_rows_if_engine_filter_applied": 0,
+          "status": "NUMERIC_SUPPORT_PASS",
+          "unknown_test_rows": 40312,
+          "unknown_train_rows_in_pre_filter_partition": 143294,
+          "unknown_validation_rows": 47227
+        },
+        {
+          "actual_stage2_training_observation": "NOT_MEASURED",
+          "benign_test_rows": 316413,
+          "benign_validation_rows": 316519,
+          "conflicted_hash_exposure": {
+            "test_heldout_rows_in_multilabel_groups": 0,
+            "train_heldout_rows_with_retained_stage1_known_twins_if_strict": 0,
+            "train_heldout_rows_with_retained_stage2_attack_twins": 0,
+            "train_multilabel_groups_with_heldout": 0,
+            "val_heldout_rows_in_multilabel_groups": 0
+          },
+          "failures": [],
+          "heldout_family": "Web/App",
+          "known_attack_families_after_holdout": 5,
+          "minimum_known_family_support_after_holdout": 894,
+          "stage2_unknown_train_rows_if_engine_filter_applied": 0,
+          "status": "NUMERIC_SUPPORT_PASS",
+          "unknown_test_rows": 200,
+          "unknown_train_rows_in_pre_filter_partition": 291,
+          "unknown_validation_rows": 200
+        }
+      ],
+      "seed": 127,
+      "split_rows": {
+        "test": 414095,
+        "train": 1264445,
+        "val": 421339
+      }
+    }
+  ],
+  "persisted_audit_output": false,
+  "protocol_b_support_rule": "Known/benign >=200 in train/val/test; unknown heldout >=200 in val/test; at least two known attacks",
+  "reconstructed_support_by_seed": {
+    "123": {
+      "test": {
+        "Benign": 316297,
+        "Botnet": 948,
+        "BruteForce": 1737,
+        "DDoS": 18852,
+        "DoS": 35758,
+        "Scan/Recon": 59680,
+        "Web/App": 200
+      },
+      "train": {
+        "Benign": 950053,
+        "Botnet": 2927,
+        "BruteForce": 4988,
+        "DDoS": 57369,
+        "DoS": 106215,
+        "Scan/Recon": 132364,
+        "Web/App": 291
+      },
+      "val": {
+        "Benign": 316211,
+        "Botnet": 928,
+        "BruteForce": 1612,
+        "DDoS": 18923,
+        "DoS": 35537,
+        "Scan/Recon": 38789,
+        "Web/App": 200
+      }
+    },
+    "124": {
+      "test": {
+        "Benign": 317751,
+        "Botnet": 1099,
+        "BruteForce": 1711,
+        "DDoS": 19477,
+        "DoS": 35357,
+        "Scan/Recon": 41300,
+        "Web/App": 200
+      },
+      "train": {
+        "Benign": 949546,
+        "Botnet": 2793,
+        "BruteForce": 5007,
+        "DDoS": 56746,
+        "DoS": 106703,
+        "Scan/Recon": 139668,
+        "Web/App": 291
+      },
+      "val": {
+        "Benign": 315264,
+        "Botnet": 911,
+        "BruteForce": 1619,
+        "DDoS": 18921,
+        "DoS": 35450,
+        "Scan/Recon": 49865,
+        "Web/App": 200
+      }
+    },
+    "125": {
+      "test": {
+        "Benign": 316401,
+        "Botnet": 1021,
+        "BruteForce": 1707,
+        "DDoS": 18798,
+        "DoS": 35395,
+        "Scan/Recon": 39546,
+        "Web/App": 200
+      },
+      "train": {
+        "Benign": 949738,
+        "Botnet": 2772,
+        "BruteForce": 4908,
+        "DDoS": 57314,
+        "DoS": 106649,
+        "Scan/Recon": 143619,
+        "Web/App": 291
+      },
+      "val": {
+        "Benign": 316422,
+        "Botnet": 1010,
+        "BruteForce": 1722,
+        "DDoS": 19032,
+        "DoS": 35466,
+        "Scan/Recon": 47668,
+        "Web/App": 200
+      }
+    },
+    "126": {
+      "test": {
+        "Benign": 317755,
+        "Botnet": 1010,
+        "BruteForce": 1646,
+        "DDoS": 18829,
+        "DoS": 35743,
+        "Scan/Recon": 52416,
+        "Web/App": 200
+      },
+      "train": {
+        "Benign": 948226,
+        "Botnet": 2872,
+        "BruteForce": 4954,
+        "DDoS": 57251,
+        "DoS": 106435,
+        "Scan/Recon": 132966,
+        "Web/App": 291
+      },
+      "val": {
+        "Benign": 316580,
+        "Botnet": 921,
+        "BruteForce": 1737,
+        "DDoS": 19064,
+        "DoS": 35332,
+        "Scan/Recon": 45451,
+        "Web/App": 200
+      }
+    },
+    "127": {
+      "test": {
+        "Benign": 316413,
+        "Botnet": 894,
+        "BruteForce": 1648,
+        "DDoS": 18979,
+        "DoS": 35649,
+        "Scan/Recon": 40312,
+        "Web/App": 200
+      },
+      "train": {
+        "Benign": 949629,
+        "Botnet": 2978,
+        "BruteForce": 5014,
+        "DDoS": 56965,
+        "DoS": 106274,
+        "Scan/Recon": 143294,
+        "Web/App": 291
+      },
+      "val": {
+        "Benign": 316519,
+        "Botnet": 931,
+        "BruteForce": 1675,
+        "DDoS": 19200,
+        "DoS": 35587,
+        "Scan/Recon": 47227,
+        "Web/App": 200
+      }
+    }
+  },
+  "result_type": "SOURCE_OBSERVATION_AND_ASSIGNMENT_METADATA_ONLY; NO_MODEL_FIT_OR_SELECTION",
+  "scientific_decisions_after_audit": {
+    "conflicting_groups": "retain_and_disclose",
+    "model_fitting_authorized": false,
+    "stage1_holdout_exclusion": true,
+    "user_approval_date": "2026-12-03"
+  },
+  "scope": "C04_GROUP_SAFE_PROTOCOL_B_SEMANTIC_PREFLIGHT_READONLY",
+  "seeds": [
+    123,
+    124,
+    125,
+    126,
+    127
+  ],
+  "source_group_independence": "NOT_ESTABLISHED",
+  "source_inventory": [
+    {
+      "relative_path": "train/part_00000.parquet",
+      "rows": 200000,
+      "sha256": "732bdad384c3db421f2c15181369d70b63103b6eef71ed7f5b901880ef6a0079",
+      "size": 28248912
+    },
+    {
+      "relative_path": "train/part_00001.parquet",
+      "rows": 187583,
+      "sha256": "ba2741b986ffdb3f53bd665885e83263b008fc72f7bda5ae4484c708868961eb",
+      "size": 20240868
+    },
+    {
+      "relative_path": "train/part_00002.parquet",
+      "rows": 129880,
+      "sha256": "99cf4d5e1aedbf00f12096e1bef4bf5e1add4e20759d5253064e42d415b505aa",
+      "size": 13488344
+    },
+    {
+      "relative_path": "train/part_00003.parquet",
+      "rows": 200000,
+      "sha256": "dcd9d2228e9fa9f34a113a5120270ed7e037dff683acb7243efe2f8462674711",
+      "size": 31021195
+    },
+    {
+      "relative_path": "train/part_00004.parquet",
+      "rows": 171621,
+      "sha256": "b5e96cf0e569faa741f389dded579ee080285497d2a5d04091227cc4363de9c6",
+      "size": 31356093
+    },
+    {
+      "relative_path": "train/part_00005.parquet",
+      "rows": 170547,
+      "sha256": "98cfefacaa89d9087c06239eaabaf18ec0ceb9d12c69d113bb28d932153cecd3",
+      "size": 26015312
+    },
+    {
+      "relative_path": "train/part_00006.parquet",
+      "rows": 121880,
+      "sha256": "37f8e3369dad19ab1e24c55df4c3e90c9054865fa9cdbe883369405ebece5cb1",
+      "size": 21934794
+    },
+    {
+      "relative_path": "train/part_00007.parquet",
+      "rows": 162379,
+      "sha256": "9efedf04ac640e27e28a37937cf46ed1b532116183512eda11fe8d3d80231c72",
+      "size": 25611837
+    },
+    {
+      "relative_path": "train/part_00008.parquet",
+      "rows": 1439,
+      "sha256": "14b07ebd149b0d1ca837ad9dbd2446f8755bafe67db1777c7c04579495bde74c",
+      "size": 280744
+    },
+    {
+      "relative_path": "train/part_00009.parquet",
+      "rows": 124202,
+      "sha256": "80a5f9a84b6a17fb952614f46b3d42cdc1422fc6f9ede5ac6913c0da50aca5bd",
+      "size": 17661175
+    },
+    {
+      "relative_path": "val/part_00000.parquet",
+      "rows": 12417,
+      "sha256": "2815f1cd75a70d3e4dbed16467b471bda1827155c23c28b031ab1f73407965d9",
+      "size": 2233609
+    },
+    {
+      "relative_path": "val/part_00001.parquet",
+      "rows": 2630,
+      "sha256": "2827b29831fd750e49f176228f5621f1aa2cf74651643c578ddbe69576c1df7b",
+      "size": 510744
+    },
+    {
+      "relative_path": "val/part_00002.parquet",
+      "rows": 29391,
+      "sha256": "909fc5cd39e23a71a8b81b53db311bbae26c39bc5b666d239859cf73e8f9f555",
+      "size": 754254
+    },
+    {
+      "relative_path": "val/part_00003.parquet",
+      "rows": 5392,
+      "sha256": "daa7f97f116aab569dd8b91c69392d7aecac2630ae691a7fc96c26af06924b68",
+      "size": 209000
+    },
+    {
+      "relative_path": "val/part_00004.parquet",
+      "rows": 37621,
+      "sha256": "f5d815eb203fd6cf027596fa9cfa2ef1e3817d43e7fd7d90d3896e6037c19e13",
+      "size": 6168120
+    },
+    {
+      "relative_path": "val/part_00005.parquet",
+      "rows": 119361,
+      "sha256": "4d4cb708601b8bbcabe9d56aecbe0754beb64149113b7da04a23a9ef9e8c3382",
+      "size": 21572021
+    },
+    {
+      "relative_path": "val/part_00006.parquet",
+      "rows": 63127,
+      "sha256": "df3f432a8f9343a047508e68d3eda72585c9fc5b7744c0607fd470854e6a9a8d",
+      "size": 9638894
+    },
+    {
+      "relative_path": "val/part_00007.parquet",
+      "rows": 45235,
+      "sha256": "1983df9e05a62bdd03130ada6771da74764b6e40e0f2ce03df89e59da990f7c7",
+      "size": 7552703
+    },
+    {
+      "relative_path": "test/part_00000.parquet",
+      "rows": 15047,
+      "sha256": "a863ef7b13ca2fb8bfc82eee54f2ebd4ecb8665a9092c0ccfeaac9fd04a4eb30",
+      "size": 2698726
+    },
+    {
+      "relative_path": "test/part_00001.parquet",
+      "rows": 34784,
+      "sha256": "5c404fff8a10b2aef07133defaff44bdf24a537901b38e4367a8fb652e74d12f",
+      "size": 920329
+    },
+    {
+      "relative_path": "test/part_00002.parquet",
+      "rows": 1278,
+      "sha256": "c5d9db04b95706c26a126098ca32ece2e27e2da3eb77dfee6761e9f5437acab4",
+      "size": 255065
+    },
+    {
+      "relative_path": "test/part_00003.parquet",
+      "rows": 12671,
+      "sha256": "15fdbf05f234bcc883a15ba55f5b619aea9aaeaacc946f6b9ce469eda58f1ade",
+      "size": 2143765
+    },
+    {
+      "relative_path": "test/part_00004.parquet",
+      "rows": 154754,
+      "sha256": "fe045df632615049ba5152743ad998ac43870f2f87d320156df78dd6b2b98559",
+      "size": 25630140
+    },
+    {
+      "relative_path": "test/part_00005.parquet",
+      "rows": 96640,
+      "sha256": "dc1551205d6e697db5a615ae469aa79beb944bfbbad27942ea356f18cbe4ad8d",
+      "size": 17782001
+    }
+  ],
+  "source_inventory_sha256": "3fd673cc7ee3102af2089e4e583b835ee0d3df1c0a4f088fc00694b1d3398863",
+  "source_revision": "9d896d5",
+  "source_unchanged": true,
+  "stage1_policy_for_future_runs": "UNDECIDED; engine default False versus strict True",
+  "status": "PASS_NUMERIC_LOAO_WITH_SEMANTIC_RESTRICTIONS",
+  "stdout_sha256": "2168876987096c0648eef0cd0ea688a6bc79272e81535b7437a608759f173156",
+  "verification_date": "2026-12-03"
+}

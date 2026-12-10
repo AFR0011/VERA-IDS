@@ -9,8 +9,9 @@ rules, or full model runs. The original COMNET evidence is unchanged.
 ## Components
 
 - `config/claim_registry.json`: eight **provisional families**, not yet atomic,
-  estimable claims. Composite C04/C07/C08 must split into separately defined
-  atomic claims before experiment freeze.
+  estimable claims. The completed descriptive C04 campaign has its own atomic
+  registry. Composite C07 and C08 still require separately defined atomic claims
+  before experiment freeze.
 - `claim_registry.py`: validates types, identifiers and registry shape; blocks
   claims lacking exact metrics, denominators, fixed anchors, evidence, audit
   gates, and uncertainty definitions from being treated as frozen.
@@ -61,6 +62,15 @@ eligibility matrix, execute only approved P2 feasibility pilots, then perform
 an explicit P3 configuration freeze. This module is not an experiment runner.
 
 ## Evidence boundary
+
+The C04 evidence gate closed on 2026-12-10 for the three frozen descriptive
+definitions in the [C04 atomic registry](../config/c04_atomic_claim_registry.json).
+The [Methods and Results](RECKONING_C04_METHODS_AND_RESULTS.md) and
+[verified aggregate evidence](../outputs/evidence/c04_frozen_campaign.json)
+cover the 60 primary cells, the 58-cell pilot-excluded analysis, and both family
+ordering denominators. The wider registry remains provisional. Inferential
+units, practical margins, and multiplicity for any later C04 extension remain
+open under `C04-04`.
 
 Prior COMNET submission provenance explicitly states that its validation-visible
 and validation-blind results are **not seed-matched causal estimates**, and its

@@ -462,7 +462,21 @@ environment; both modules passed separately in the isolated environment.
 Release-scan exit zero is not a clean-release claim; findings remain in local
 audit evidence.
 
-### Approved DOC scientific pilot — interrupted; successor recovery approved
+### Approved DOC scientific pilot — completed through successor recovery
+
+**Current checkpoint, 2026-12-03:** the approved successor completed on November
+22. The completed-run verifier now passes source, preparation, journal, seal,
+test-population and metric bindings. Training stopped by patience at 64 total
+epochs; epoch 59 was selected. Evaluation covers 1,190,899 test rows:
+macro-F1 0.6474520175097872, unknown recall 46,712/176,511
+(0.26464073060602455), known false-unknown rate 49,676/1,014,388
+(0.04897139950393735). This is a paper-rule tabular adaptation at its native
+operating point, not a policy-matched superiority comparison with VERA or EFC.
+The two DOC recovery regression tests passed in the isolated Torch environment
+on December 3 (23.62 seconds). No training or evaluation was rerun.
+The [compact receipt](../experiments/literature/DOC_RECOVERY_SUCCESS.json) has
+SHA-256 `14b0ab30903f0f7dc9cd6f3d00dfcc96c5492f9fc503bb49b88ac57907a3eb89`.
+The paragraphs below preserve the earlier interruption and recovery decision.
 
 On 2026-11-20 the user approved implementation, synthetic verification and one
 bounded scientific pilot. The batch uses this verified preparation with a **fresh** model
@@ -519,5 +533,6 @@ or patience state; keep the original 100-epoch total cap; grant a new 120-minute
 fit window and 15-minute post-fit window with unchanged resource limits. The
 original request and deadline remain immutable. Recovery implementation and
 synthetic verification precede launch; the next supervisor will run independently
-of the chat's command session. No scientific performance result is claimed yet.
+of the chat's command session. At that historical checkpoint no scientific
+performance result was available; the verified completion above supersedes it.
 Historical completed readiness source bytes remain unchanged.

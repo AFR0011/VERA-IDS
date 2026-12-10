@@ -1,0 +1,726 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-10",
+  "scope": "CICIoT2023 B_day_file read-only source and prepared value audit",
+  "preflight_sha256": "cb7bc587cb90af233d99e1aa95dae61a30c39396d35ed636f9c26d5a6fa60198",
+  "source": {
+    "assignments": {
+      "train": 119,
+      "val": 25,
+      "test": 25
+    },
+    "rows": {
+      "train": 28286634,
+      "val": 9237583,
+      "test": 9162362
+    },
+    "unique_source_csv_sha256": 169,
+    "cross_split_identical_source_file_groups": 0,
+    "source_label_histogram_mismatches": 0,
+    "shards_with_all_34_native_labels": 169,
+    "source_content_manifest_sha256": "096a9a1089630840500e679ff1cd6aceae068f9085685b19f868a6c6aef853a6",
+    "source_content_manifest_encoding": "Ordered by case-folded ASCII CSV basename. UTF-8 lines basename|split|byte length|SHA-256 followed by LF.",
+    "released_csv_capture_or_run_id_present": false,
+    "authenticated_file_to_capture_assignments": 0
+  },
+  "proxies": {
+    "feature_values_rounded_to_decimal_places": 3,
+    "documented_window_regimes_by_scenario": "DDoS, DoS, and Mirai native labels in the 100-packet group. Benign and remaining native labels in the 10-packet group.",
+    "source": "https://doi.org/10.3390/s23135941",
+    "observed_window_descriptors": {
+      "train": {
+        "10": {
+          "rows": 709383,
+          "number_9_5": 22698,
+          "weight_141_55": 22691
+        },
+        "100": {
+          "rows": 2966955,
+          "number_9_5": 2958281,
+          "weight_141_55": 2957798
+        }
+      },
+      "val": {
+        "10": {
+          "rows": 231845,
+          "number_9_5": 7446,
+          "weight_141_55": 7445
+        },
+        "100": {
+          "rows": 968396,
+          "number_9_5": 965490,
+          "weight_141_55": 965344
+        }
+      },
+      "test": {
+        "10": {
+          "rows": 230141,
+          "number_9_5": 7151,
+          "weight_141_55": 7150
+        },
+        "100": {
+          "rows": 960758,
+          "number_9_5": 957951,
+          "weight_141_55": 957809
+        }
+      }
+    },
+    "ten_packet_test_number_9_5_native_label": "VulnerabilityScan",
+    "nonfinite_retained_feature_value_count": 0
+  },
+  "overlap": {
+    "prepared_feature_count": 46,
+    "prepared_part_count": 369,
+    "representation_definitions": {
+      "exact": "Prepared little-endian binary64 with signed zero normalized and labels excluded. BLAKE2b-128 fingerprint of each row. Positives independently confirmed byte-for-byte within the matching family.",
+      "reduced_precision": "Same prepared values with the low 36 binary64 fraction bits cleared before fingerprinting. Remaining 16 explicit fraction bits retained.",
+      "float32_sensitivity": "Plain conversion of each prepared feature to binary32 before fingerprinting."
+    },
+    "prepared_populations": {
+      "train": {
+        "exact": {
+          "within_distinct": 3676335,
+          "within_multi_family_vectors": 0,
+          "match": {
+            "val": {
+              "Benign": {
+                "rows": 181673,
+                "shared": 0,
+                "same_family": 0,
+                "different_family": 0
+              },
+              "Botnet": {
+                "rows": 545525,
+                "shared": 0,
+                "same_family": 0,
+                "different_family": 0
+              },
+              "BruteForce": {
+                "rows": 7905,
+                "shared": 0,
+                "same_family": 0,
+                "different_family": 0
+              },
+              "DDoS": {
+                "rows": 1832463,
+                "shared": 0,
+                "same_family": 0,
+                "different_family": 0
+              },
+              "DoS": {
+                "rows": 588967,
+                "shared": 0,
+                "same_family": 0,
+                "different_family": 0
+              },
+              "Other": {
+                "rows": 305134,
+                "shared": 0,
+                "same_family": 0,
+                "different_family": 0
+              },
+              "Scan/Recon": {
+                "rows": 214671,
+                "shared": 1,
+                "same_family": 1,
+                "different_family": 0
+              }
+            },
+            "test": {
+              "Benign": {
+                "rows": 181673,
+                "shared": 0,
+                "same_family": 0,
+                "different_family": 0
+              },
+              "Botnet": {
+                "rows": 545525,
+                "shared": 0,
+                "same_family": 0,
+                "different_family": 0
+              },
+              "BruteForce": {
+                "rows": 7905,
+                "shared": 0,
+                "same_family": 0,
+                "different_family": 0
+              },
+              "DDoS": {
+                "rows": 1832463,
+                "shared": 0,
+                "same_family": 0,
+                "different_family": 0
+              },
+              "DoS": {
+                "rows": 588967,
+                "shared": 0,
+                "same_family": 0,
+                "different_family": 0
+              },
+              "Other": {
+                "rows": 305134,
+                "shared": 0,
+                "same_family": 0,
+                "different_family": 0
+              },
+              "Scan/Recon": {
+                "rows": 214671,
+                "shared": 2,
+                "same_family": 2,
+                "different_family": 0
+              }
+            }
+          },
+          "content_digest": "9cc37c9e91bcfecfef6700297be37c837d39e731f0eb06fcaf796fa667617b9a"
+        },
+        "quantized": {
+          "within_distinct": 3321714,
+          "within_multi_family_vectors": 0,
+          "match": {
+            "val": {
+              "Benign": {
+                "rows": 181673,
+                "shared": 5,
+                "same_family": 5,
+                "different_family": 0
+              },
+              "Botnet": {
+                "rows": 545525,
+                "shared": 57999,
+                "same_family": 57999,
+                "different_family": 0
+              },
+              "BruteForce": {
+                "rows": 7905,
+                "shared": 0,
+                "same_family": 0,
+                "different_family": 0
+              },
+              "DDoS": {
+                "rows": 1832463,
+                "shared": 203264,
+                "same_family": 203264,
+                "different_family": 0
+              },
+              "DoS": {
+                "rows": 588967,
+                "shared": 36114,
+                "same_family": 36114,
+                "different_family": 0
+              },
+              "Other": {
+                "rows": 305134,
+                "shared": 20,
+                "same_family": 20,
+                "different_family": 0
+              },
+              "Scan/Recon": {
+                "rows": 214671,
+                "shared": 107,
+                "same_family": 107,
+                "different_family": 0
+              }
+            },
+            "test": {
+              "Benign": {
+                "rows": 181673,
+                "shared": 0,
+                "same_family": 0,
+                "different_family": 0
+              },
+              "Botnet": {
+                "rows": 545525,
+                "shared": 57569,
+                "same_family": 57569,
+                "different_family": 0
+              },
+              "BruteForce": {
+                "rows": 7905,
+                "shared": 0,
+                "same_family": 0,
+                "different_family": 0
+              },
+              "DDoS": {
+                "rows": 1832463,
+                "shared": 202414,
+                "same_family": 202414,
+                "different_family": 0
+              },
+              "DoS": {
+                "rows": 588967,
+                "shared": 36091,
+                "same_family": 36091,
+                "different_family": 0
+              },
+              "Other": {
+                "rows": 305134,
+                "shared": 13,
+                "same_family": 13,
+                "different_family": 0
+              },
+              "Scan/Recon": {
+                "rows": 214671,
+                "shared": 99,
+                "same_family": 99,
+                "different_family": 0
+              }
+            }
+          },
+          "content_digest": "88d9e0f0059f5d44dfb8e7c9a1467401a3ff40f847a9d402432a7263da8700e2"
+        }
+      },
+      "val": {
+        "exact": {
+          "within_distinct": 1200241,
+          "within_multi_family_vectors": 0,
+          "match": {
+            "train": {
+              "Benign": {
+                "rows": 59469,
+                "shared": 0,
+                "same_family": 0,
+                "different_family": 0
+              },
+              "Botnet": {
+                "rows": 177964,
+                "shared": 0,
+                "same_family": 0,
+                "different_family": 0
+              },
+              "BruteForce": {
+                "rows": 2573,
+                "shared": 0,
+                "same_family": 0,
+                "different_family": 0
+              },
+              "DDoS": {
+                "rows": 598089,
+                "shared": 0,
+                "same_family": 0,
+                "different_family": 0
+              },
+              "DoS": {
+                "rows": 192343,
+                "shared": 0,
+                "same_family": 0,
+                "different_family": 0
+              },
+              "Other": {
+                "rows": 99738,
+                "shared": 0,
+                "same_family": 0,
+                "different_family": 0
+              },
+              "Scan/Recon": {
+                "rows": 70065,
+                "shared": 1,
+                "same_family": 1,
+                "different_family": 0
+              }
+            },
+            "test": {
+              "Benign": {
+                "rows": 59469,
+                "shared": 0,
+                "same_family": 0,
+                "different_family": 0
+              },
+              "Botnet": {
+                "rows": 177964,
+                "shared": 0,
+                "same_family": 0,
+                "different_family": 0
+              },
+              "BruteForce": {
+                "rows": 2573,
+                "shared": 0,
+                "same_family": 0,
+                "different_family": 0
+              },
+              "DDoS": {
+                "rows": 598089,
+                "shared": 0,
+                "same_family": 0,
+                "different_family": 0
+              },
+              "DoS": {
+                "rows": 192343,
+                "shared": 0,
+                "same_family": 0,
+                "different_family": 0
+              },
+              "Other": {
+                "rows": 99738,
+                "shared": 0,
+                "same_family": 0,
+                "different_family": 0
+              },
+              "Scan/Recon": {
+                "rows": 70065,
+                "shared": 0,
+                "same_family": 0,
+                "different_family": 0
+              }
+            }
+          },
+          "content_digest": "8be386d4d76c47d8e6a2674f1b2783a858555f9230b7968ca9a348f0c510e5c8"
+        },
+        "quantized": {
+          "within_distinct": 1139959,
+          "within_multi_family_vectors": 0,
+          "match": {
+            "train": {
+              "Benign": {
+                "rows": 59469,
+                "shared": 1,
+                "same_family": 1,
+                "different_family": 0
+              },
+              "Botnet": {
+                "rows": 177964,
+                "shared": 30796,
+                "same_family": 30796,
+                "different_family": 0
+              },
+              "BruteForce": {
+                "rows": 2573,
+                "shared": 0,
+                "same_family": 0,
+                "different_family": 0
+              },
+              "DDoS": {
+                "rows": 598089,
+                "shared": 121906,
+                "same_family": 121906,
+                "different_family": 0
+              },
+              "DoS": {
+                "rows": 192343,
+                "shared": 24804,
+                "same_family": 24804,
+                "different_family": 0
+              },
+              "Other": {
+                "rows": 99738,
+                "shared": 17,
+                "same_family": 17,
+                "different_family": 0
+              },
+              "Scan/Recon": {
+                "rows": 70065,
+                "shared": 79,
+                "same_family": 79,
+                "different_family": 0
+              }
+            },
+            "test": {
+              "Benign": {
+                "rows": 59469,
+                "shared": 3,
+                "same_family": 3,
+                "different_family": 0
+              },
+              "Botnet": {
+                "rows": 177964,
+                "shared": 18645,
+                "same_family": 18645,
+                "different_family": 0
+              },
+              "BruteForce": {
+                "rows": 2573,
+                "shared": 0,
+                "same_family": 0,
+                "different_family": 0
+              },
+              "DDoS": {
+                "rows": 598089,
+                "shared": 66433,
+                "same_family": 66433,
+                "different_family": 0
+              },
+              "DoS": {
+                "rows": 192343,
+                "shared": 11675,
+                "same_family": 11675,
+                "different_family": 0
+              },
+              "Other": {
+                "rows": 99738,
+                "shared": 7,
+                "same_family": 7,
+                "different_family": 0
+              },
+              "Scan/Recon": {
+                "rows": 70065,
+                "shared": 29,
+                "same_family": 29,
+                "different_family": 0
+              }
+            }
+          },
+          "content_digest": "716a32e7dcd051e4985381a2d292b16a5c35654aa0b6cc3f2f99931b77f2ccb0"
+        }
+      },
+      "test": {
+        "exact": {
+          "within_distinct": 1190899,
+          "within_multi_family_vectors": 0,
+          "match": {
+            "train": {
+              "Benign": {
+                "rows": 58858,
+                "shared": 0,
+                "same_family": 0,
+                "different_family": 0
+              },
+              "Botnet": {
+                "rows": 176511,
+                "shared": 0,
+                "same_family": 0,
+                "different_family": 0
+              },
+              "BruteForce": {
+                "rows": 2586,
+                "shared": 0,
+                "same_family": 0,
+                "different_family": 0
+              },
+              "DDoS": {
+                "rows": 593693,
+                "shared": 0,
+                "same_family": 0,
+                "different_family": 0
+              },
+              "DoS": {
+                "rows": 190554,
+                "shared": 0,
+                "same_family": 0,
+                "different_family": 0
+              },
+              "Other": {
+                "rows": 98868,
+                "shared": 0,
+                "same_family": 0,
+                "different_family": 0
+              },
+              "Scan/Recon": {
+                "rows": 69829,
+                "shared": 2,
+                "same_family": 2,
+                "different_family": 0
+              }
+            },
+            "val": {
+              "Benign": {
+                "rows": 58858,
+                "shared": 0,
+                "same_family": 0,
+                "different_family": 0
+              },
+              "Botnet": {
+                "rows": 176511,
+                "shared": 0,
+                "same_family": 0,
+                "different_family": 0
+              },
+              "BruteForce": {
+                "rows": 2586,
+                "shared": 0,
+                "same_family": 0,
+                "different_family": 0
+              },
+              "DDoS": {
+                "rows": 593693,
+                "shared": 0,
+                "same_family": 0,
+                "different_family": 0
+              },
+              "DoS": {
+                "rows": 190554,
+                "shared": 0,
+                "same_family": 0,
+                "different_family": 0
+              },
+              "Other": {
+                "rows": 98868,
+                "shared": 0,
+                "same_family": 0,
+                "different_family": 0
+              },
+              "Scan/Recon": {
+                "rows": 69829,
+                "shared": 0,
+                "same_family": 0,
+                "different_family": 0
+              }
+            }
+          },
+          "content_digest": "7e6efdffa3b521a091cef9a9a34b576aff9110d36cead00e773e05b67b49ef03"
+        },
+        "quantized": {
+          "within_distinct": 1130801,
+          "within_multi_family_vectors": 0,
+          "match": {
+            "train": {
+              "Benign": {
+                "rows": 58858,
+                "shared": 0,
+                "same_family": 0,
+                "different_family": 0
+              },
+              "Botnet": {
+                "rows": 176511,
+                "shared": 30590,
+                "same_family": 30590,
+                "different_family": 0
+              },
+              "BruteForce": {
+                "rows": 2586,
+                "shared": 0,
+                "same_family": 0,
+                "different_family": 0
+              },
+              "DDoS": {
+                "rows": 593693,
+                "shared": 121179,
+                "same_family": 121179,
+                "different_family": 0
+              },
+              "DoS": {
+                "rows": 190554,
+                "shared": 24860,
+                "same_family": 24860,
+                "different_family": 0
+              },
+              "Other": {
+                "rows": 98868,
+                "shared": 10,
+                "same_family": 10,
+                "different_family": 0
+              },
+              "Scan/Recon": {
+                "rows": 69829,
+                "shared": 79,
+                "same_family": 79,
+                "different_family": 0
+              }
+            },
+            "val": {
+              "Benign": {
+                "rows": 58858,
+                "shared": 2,
+                "same_family": 2,
+                "different_family": 0
+              },
+              "Botnet": {
+                "rows": 176511,
+                "shared": 18692,
+                "same_family": 18692,
+                "different_family": 0
+              },
+              "BruteForce": {
+                "rows": 2586,
+                "shared": 0,
+                "same_family": 0,
+                "different_family": 0
+              },
+              "DDoS": {
+                "rows": 593693,
+                "shared": 66364,
+                "same_family": 66364,
+                "different_family": 0
+              },
+              "DoS": {
+                "rows": 190554,
+                "shared": 11676,
+                "same_family": 11676,
+                "different_family": 0
+              },
+              "Other": {
+                "rows": 98868,
+                "shared": 8,
+                "same_family": 8,
+                "different_family": 0
+              },
+              "Scan/Recon": {
+                "rows": 69829,
+                "shared": 26,
+                "same_family": 26,
+                "different_family": 0
+              }
+            }
+          },
+          "content_digest": "88d2da687929e690c26d9d57da43a8d83e6909a8183d219a531a5e67eb65c168"
+        }
+      }
+    },
+    "float32_target_row_counts_by_family": {
+      "train_to_val": {
+        "Benign": 1,
+        "Botnet": 29151,
+        "BruteForce": 0,
+        "DDoS": 114454,
+        "DoS": 20735,
+        "Other": 12,
+        "Scan/Recon": 77
+      },
+      "train_to_test": {
+        "Benign": 0,
+        "Botnet": 28968,
+        "BruteForce": 0,
+        "DDoS": 113799,
+        "DoS": 20789,
+        "Other": 7,
+        "Scan/Recon": 74
+      },
+      "val_to_test": {
+        "Benign": 2,
+        "Botnet": 16740,
+        "BruteForce": 0,
+        "DDoS": 61048,
+        "DoS": 9914,
+        "Other": 4,
+        "Scan/Recon": 25
+      }
+    },
+    "exact_scan_recon_independent_byte_matches": {
+      "train_val": 1,
+      "train_test": 2,
+      "val_test": 0
+    },
+    "meaning": "Rows with at least one same-vector match in the named split. Distinct packets or flows can have matching feature vectors."
+  },
+  "holdout_eligibility": {
+    "Botnet": {
+      "numeric_support_floor_pass": true,
+      "capture_independent_inference": false,
+      "disposition": "restricted_historical_fixed_corpus_descriptive_pilot"
+    },
+    "BruteForce": {
+      "numeric_support_floor_pass": true,
+      "capture_independent_inference": false,
+      "disposition": "open_capture_provenance_and_window_proxy"
+    },
+    "DDoS": {
+      "numeric_support_floor_pass": true,
+      "capture_independent_inference": false,
+      "disposition": "open_high_reduced_precision_overlap"
+    },
+    "DoS": {
+      "numeric_support_floor_pass": true,
+      "capture_independent_inference": false,
+      "disposition": "open_high_reduced_precision_overlap"
+    },
+    "Other": {
+      "numeric_support_floor_pass": true,
+      "capture_independent_inference": false,
+      "disposition": "open_capture_provenance_and_window_proxy"
+    },
+    "Scan/Recon": {
+      "numeric_support_floor_pass": true,
+      "capture_independent_inference": false,
+      "disposition": "open_verified_exact_feature_overlap"
+    }
+  },
+  "experiment_performed": false
+}

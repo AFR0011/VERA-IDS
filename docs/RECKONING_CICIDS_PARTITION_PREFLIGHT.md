@@ -1,8 +1,8 @@
 # CICIDS2017 partition regeneration preflight
 
-Updated 2026-11-19. Historical-recipe replay, user-adopted contiguous-assignment
-metadata audit and raw-label reconciliation. No new split data or trained models
-were produced.
+Updated 2026-12-03. Historical-recipe replay, approved contiguous materialization,
+semantic support and representation/label audits. No new C04 models were fitted.
+Earlier dated sections preserve the scope and limits of their own checkpoints.
 
 ## Recovered group-safe recipe
 
@@ -200,4 +200,88 @@ attack executions. No classifier was fitted or scored.
 [Compact completion and provenance](../experiments/cicids_partition/MATERIALIZATION_SUCCESS.json),
 SHA-256 `266b0c46ac5062e0c773e6176a6ad64b72ac00b0f369737c0e0dea296aa88eea`,
 records the exact support totals, assignment and per-part bindings. The required
-repository checks are running for this new materializer.
+repository checks were started at that checkpoint; this report does not claim
+all nine completed without a terminal check record.
+
+### Group-safe semantic preflight and decisions — 2026-12-03
+
+The corrected v02 read-only audit passed all **30 numeric LOAO support cells**
+(five seeds, six held-out families). All five prior assignment digests and the
+24-part source inventory matched. Independent checks reconstructed support
+counts and conflict exposures from the compact output. Runtime was 92.97 seconds,
+peak worker RSS 1,132,908,544 bytes; the 900-second/4-GiB limits were preserved.
+Available host RAM remained telemetry only. No new splits or models were made.
+
+The 14 conflicting feature-hash groups contain **217 rows: 15 Benign and 202
+Scan/Recon**. With Scan/Recon held out and strict Stage-1 exclusion, retained
+Benign hashes match 139, 168, 114, 145 and 61 excluded TRAIN rows for seeds
+123–127 respectively. These are within-TRAIN label conflicts, not evidence of
+cross-split leakage. Stage 2 has no retained attack twins within these 14 groups.
+Exact predictor equality within the groups remains unverified; neither this
+audit nor hash-group separation establishes independent attack executions.
+
+The user approved **strict Stage-1 held-out-family exclusion** for future C04
+pilots and **retention with disclosure** of these conflicts. Historical results
+remain unchanged; no conflict filtering or new model fitting is authorized by
+these decisions. The first pilot still needs a concrete scientific and resource
+contract. The [compact receipt](../experiments/cicids_partition/SEMANTIC_PREFLIGHT_SUCCESS.json)
+preserves the original audit observations separately from the later decisions;
+SHA-256 `1ea631957fccc19fbf01b133e3d46670c39a02b07c5019479439d1ed3e8863d2`.
+
+
+A subsequent bounded exact-value check on December 3 confirms that all 84
+processed predictors are exactly equal within each of the 14 groups, using
+parsed scalar equality without tolerance and an independent column-cardinality
+check. Thus these 217 rows contain confirmed identical-input label conflicts,
+not merely hash matches. Runtime was 15.453 seconds and peak worker RSS
+928,858,112 bytes; source inventory and the seed-123 assignment digest matched.
+The five synthetic equality/missing-value/difference checks passed. This checks
+only those 14 groups, not all feature groups, near-duplicates or label truth.
+The [read-only audit source](../experiments/cicids_partition/conflict_values_readonly.py)
+and [compact result](../experiments/cicids_partition/CONFLICT_VALUE_AUDIT_SUCCESS.json)
+are retained; receipt SHA-256
+`ac8a79fd8fcc8298f04ccc283bf13ce07040b62219e305ee5f4c5a0b02099862`.
+The earlier semantic receipt remains unchanged.
+
+### Model-input projection and label census — 2026-12-03
+
+The historical generator's 84-column hash includes `attempted_category`, which
+the model engine excludes. Under the current engine, the inspected schema has
+81 numeric inputs and two categorical port buckets. A read-only seed-123 check
+found the same 1,735,180 unique hashes and zero cross-split hash overlap after
+projecting to these 83 columns. Runtime was 33.063 seconds, peak worker RSS
+1,049,911,296 bytes. Source hashes and the assignment matched; two synthetic
+group/row-overlap checks passed. This establishes the checked pre-transform
+hash property only, not corpus-wide exact equality, post-transform separation,
+other seeds or capture independence.
+
+See the [auditable source](../experiments/cicids_partition/model_input_groups_readonly.py)
+and [result](../experiments/cicids_partition/MODEL_INPUT_GROUP_AUDIT_SUCCESS.json),
+SHA-256 `6271aaa01ac265ea1f6b23aaac5ac0ac39136a4eb4d3e8c9116bfca1973d254c`.
+
+A separate label-only census reproduced all seven family totals against the
+20-unit metadata. The retained corpus contains 24 fine labels. In particular,
+the coarse Botnet family combines 736 `Botnet` rows with 4,067 `Botnet - Attempted`
+rows (84.676% attempted). No labels were changed. Runtime was 2.453 seconds,
+peak worker RSS 168,964,096 bytes, with source hashes unchanged. The
+[census source](../experiments/cicids_partition/fine_label_census_readonly.py)
+and [result](../experiments/cicids_partition/FINE_LABEL_CENSUS_SUCCESS.json)
+are retained; receipt SHA-256
+`ff5b0f573957a47ea952d61598270518862f45759e059fd9dff5841381ace44d`.
+
+The [CNS2022 authors' documentation](https://intrusion-detection.distrinet-research.be/CNS2022/CICIDS2017.html)
+distinguishes failed/attempted connections from its Botnet label and describes
+label rules using time, identity and traffic attributes. The local column and
+label names are consistent with that documented representation, but an exact
+provider-release byte match has not been established. These checks do not
+independently establish malicious behavior, eliminate indirect proxies or turn
+day segments into independent attack executions. The original
+[UNB dataset description](https://www.unb.ca/cic/datasets/ids-2017.html) describes
+scheduled attacks during a five-day capture, which is also insufficient evidence
+for treating local partition units as independent executions.
+
+The user chose **drafting both seed-123 constructions with Botnet held out**.
+The [pilot draft](RECKONING_C04_BOTNET_PILOT_DRAFT.md) identifies the resulting
+target limitations and separates adopted choices from proposed preprocessing,
+RF and selection policies. No new fit, label mapping or execution freeze follows
+from this drafting decision.

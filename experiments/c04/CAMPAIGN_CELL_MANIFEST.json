@@ -1,0 +1,1763 @@
+{
+  "assignments": {
+    "contiguous-123": {
+      "assignment_sha256": "7a119beff34fc5b461838d11fe60e6df0d9aafb7092f5e0e6b833fe3f6b32c82",
+      "construction": "contiguous",
+      "partition_seed": 123,
+      "support": {
+        "test": {
+          "Benign": 253544,
+          "Botnet": 666,
+          "BruteForce": 459,
+          "DDoS": 19234,
+          "DoS": 99430,
+          "Scan/Recon": 70895,
+          "Web/App": 237
+        },
+        "train": {
+          "Benign": 995862,
+          "Botnet": 3385,
+          "BruteForce": 5833,
+          "DDoS": 60389,
+          "DoS": 71762,
+          "Scan/Recon": 85875,
+          "Web/App": 241
+        },
+        "val": {
+          "Benign": 333155,
+          "Botnet": 752,
+          "BruteForce": 2045,
+          "DDoS": 15521,
+          "DoS": 6318,
+          "Scan/Recon": 74063,
+          "Web/App": 213
+        }
+      }
+    },
+    "contiguous-124": {
+      "assignment_sha256": "bea038a4b5ddd81421b885dab3f9ff2782d5214ee0ec855f79d0a54c562355e0",
+      "construction": "contiguous",
+      "partition_seed": 124,
+      "support": {
+        "test": {
+          "Benign": 277381,
+          "Botnet": 2597,
+          "BruteForce": 381,
+          "DDoS": 44755,
+          "DoS": 99430,
+          "Scan/Recon": 19703,
+          "Web/App": 213
+        },
+        "train": {
+          "Benign": 937829,
+          "Botnet": 1454,
+          "BruteForce": 7492,
+          "DDoS": 34868,
+          "DoS": 64098,
+          "Scan/Recon": 133731,
+          "Web/App": 237
+        },
+        "val": {
+          "Benign": 367351,
+          "Botnet": 752,
+          "BruteForce": 464,
+          "DDoS": 15521,
+          "DoS": 13982,
+          "Scan/Recon": 77399,
+          "Web/App": 241
+        }
+      }
+    },
+    "contiguous-125": {
+      "assignment_sha256": "6c787404a43a64a30b9c93278e69c1fccdcc3689d3a0f3d5accbfb27e03fc45d",
+      "construction": "contiguous",
+      "partition_seed": 125,
+      "support": {
+        "test": {
+          "Benign": 345310,
+          "Botnet": 666,
+          "BruteForce": 459,
+          "DDoS": 19234,
+          "DoS": 7664,
+          "Scan/Recon": 70895,
+          "Web/App": 237
+        },
+        "train": {
+          "Benign": 880880,
+          "Botnet": 1540,
+          "BruteForce": 7353,
+          "DDoS": 31155,
+          "DoS": 163528,
+          "Scan/Recon": 128721,
+          "Web/App": 213
+        },
+        "val": {
+          "Benign": 356371,
+          "Botnet": 2597,
+          "BruteForce": 525,
+          "DDoS": 44755,
+          "DoS": 6318,
+          "Scan/Recon": 31217,
+          "Web/App": 241
+        }
+      }
+    },
+    "contiguous-126": {
+      "assignment_sha256": "155dd44a9a76ed84996bd77799f88d82f3bc57cbac83f93067c2450759f4237e",
+      "construction": "contiguous",
+      "partition_seed": 126,
+      "support": {
+        "test": {
+          "Benign": 275313,
+          "Botnet": 752,
+          "BruteForce": 525,
+          "DDoS": 15521,
+          "DoS": 64098,
+          "Scan/Recon": 85577,
+          "Web/App": 241
+        },
+        "train": {
+          "Benign": 964463,
+          "Botnet": 3263,
+          "BruteForce": 7353,
+          "DDoS": 63989,
+          "DoS": 105748,
+          "Scan/Recon": 68361,
+          "Web/App": 213
+        },
+        "val": {
+          "Benign": 342785,
+          "Botnet": 788,
+          "BruteForce": 459,
+          "DDoS": 15634,
+          "DoS": 7664,
+          "Scan/Recon": 76895,
+          "Web/App": 237
+        }
+      }
+    },
+    "contiguous-127": {
+      "assignment_sha256": "7f75b6eb2d1518c149f980dbb20440a382d967dc9d1aa8f30367070f9510cb0d",
+      "construction": "contiguous",
+      "partition_seed": 127,
+      "support": {
+        "test": {
+          "Benign": 254342,
+          "Botnet": 788,
+          "BruteForce": 381,
+          "DDoS": 15634,
+          "DoS": 99430,
+          "Scan/Recon": 73666,
+          "Web/App": 213
+        },
+        "train": {
+          "Benign": 1014418,
+          "Botnet": 3349,
+          "BruteForce": 7497,
+          "DDoS": 60276,
+          "DoS": 7664,
+          "Scan/Recon": 86272,
+          "Web/App": 241
+        },
+        "val": {
+          "Benign": 313801,
+          "Botnet": 666,
+          "BruteForce": 459,
+          "DDoS": 19234,
+          "DoS": 70416,
+          "Scan/Recon": 70895,
+          "Web/App": 237
+        }
+      }
+    },
+    "group-safe-123": {
+      "assignment_sha256": "44b48ca56a8240b938ebb5e02c93ab814c94f411a761f08d87403d4df3cc2c7a",
+      "construction": "group-safe",
+      "partition_seed": 123,
+      "support": {
+        "test": {
+          "Benign": 316297,
+          "Botnet": 948,
+          "BruteForce": 1737,
+          "DDoS": 18852,
+          "DoS": 35758,
+          "Scan/Recon": 59680,
+          "Web/App": 200
+        },
+        "train": {
+          "Benign": 950053,
+          "Botnet": 2927,
+          "BruteForce": 4988,
+          "DDoS": 57369,
+          "DoS": 106215,
+          "Scan/Recon": 132364,
+          "Web/App": 291
+        },
+        "val": {
+          "Benign": 316211,
+          "Botnet": 928,
+          "BruteForce": 1612,
+          "DDoS": 18923,
+          "DoS": 35537,
+          "Scan/Recon": 38789,
+          "Web/App": 200
+        }
+      }
+    },
+    "group-safe-124": {
+      "assignment_sha256": "79ba80c9e8d692a84c5c35d8c1749c5a4503f7b876db3a49647b65956b1792c8",
+      "construction": "group-safe",
+      "partition_seed": 124,
+      "support": {
+        "test": {
+          "Benign": 317751,
+          "Botnet": 1099,
+          "BruteForce": 1711,
+          "DDoS": 19477,
+          "DoS": 35357,
+          "Scan/Recon": 41300,
+          "Web/App": 200
+        },
+        "train": {
+          "Benign": 949546,
+          "Botnet": 2793,
+          "BruteForce": 5007,
+          "DDoS": 56746,
+          "DoS": 106703,
+          "Scan/Recon": 139668,
+          "Web/App": 291
+        },
+        "val": {
+          "Benign": 315264,
+          "Botnet": 911,
+          "BruteForce": 1619,
+          "DDoS": 18921,
+          "DoS": 35450,
+          "Scan/Recon": 49865,
+          "Web/App": 200
+        }
+      }
+    },
+    "group-safe-125": {
+      "assignment_sha256": "49bb431d73d547c3f7ac65897636f48aa1e6028c46618e5bde52fcd628947a82",
+      "construction": "group-safe",
+      "partition_seed": 125,
+      "support": {
+        "test": {
+          "Benign": 316401,
+          "Botnet": 1021,
+          "BruteForce": 1707,
+          "DDoS": 18798,
+          "DoS": 35395,
+          "Scan/Recon": 39546,
+          "Web/App": 200
+        },
+        "train": {
+          "Benign": 949738,
+          "Botnet": 2772,
+          "BruteForce": 4908,
+          "DDoS": 57314,
+          "DoS": 106649,
+          "Scan/Recon": 143619,
+          "Web/App": 291
+        },
+        "val": {
+          "Benign": 316422,
+          "Botnet": 1010,
+          "BruteForce": 1722,
+          "DDoS": 19032,
+          "DoS": 35466,
+          "Scan/Recon": 47668,
+          "Web/App": 200
+        }
+      }
+    },
+    "group-safe-126": {
+      "assignment_sha256": "65078db58ac170827df0613a38f262aac4c95405080b37a724e768884065f737",
+      "construction": "group-safe",
+      "partition_seed": 126,
+      "support": {
+        "test": {
+          "Benign": 317755,
+          "Botnet": 1010,
+          "BruteForce": 1646,
+          "DDoS": 18829,
+          "DoS": 35743,
+          "Scan/Recon": 52416,
+          "Web/App": 200
+        },
+        "train": {
+          "Benign": 948226,
+          "Botnet": 2872,
+          "BruteForce": 4954,
+          "DDoS": 57251,
+          "DoS": 106435,
+          "Scan/Recon": 132966,
+          "Web/App": 291
+        },
+        "val": {
+          "Benign": 316580,
+          "Botnet": 921,
+          "BruteForce": 1737,
+          "DDoS": 19064,
+          "DoS": 35332,
+          "Scan/Recon": 45451,
+          "Web/App": 200
+        }
+      }
+    },
+    "group-safe-127": {
+      "assignment_sha256": "51f13b423a99520ca8a3cf02f4ae441b4fae9b8f5a31d1c15eae2f06e587fd11",
+      "construction": "group-safe",
+      "partition_seed": 127,
+      "support": {
+        "test": {
+          "Benign": 316413,
+          "Botnet": 894,
+          "BruteForce": 1648,
+          "DDoS": 18979,
+          "DoS": 35649,
+          "Scan/Recon": 40312,
+          "Web/App": 200
+        },
+        "train": {
+          "Benign": 949629,
+          "Botnet": 2978,
+          "BruteForce": 5014,
+          "DDoS": 56965,
+          "DoS": 106274,
+          "Scan/Recon": 143294,
+          "Web/App": 291
+        },
+        "val": {
+          "Benign": 316519,
+          "Botnet": 931,
+          "BruteForce": 1675,
+          "DDoS": 19200,
+          "DoS": 35587,
+          "Scan/Recon": 47227,
+          "Web/App": 200
+        }
+      }
+    }
+  },
+  "cells": [
+    {
+      "assignment_sha256": "7a119beff34fc5b461838d11fe60e6df0d9aafb7092f5e0e6b833fe3f6b32c82",
+      "construction": "contiguous",
+      "holdout": "Botnet",
+      "id": "cell-00",
+      "labels": [
+        "Benign",
+        "BruteForce",
+        "DDoS",
+        "DoS",
+        "Scan/Recon",
+        "Web/App",
+        "Unknown"
+      ],
+      "model_seeds": {
+        "stage1": 123,
+        "stage2": 133
+      },
+      "partition": "contiguous-123",
+      "partition_seed": 123,
+      "pilot_informed": true,
+      "status": "NOT_RUN"
+    },
+    {
+      "assignment_sha256": "7a119beff34fc5b461838d11fe60e6df0d9aafb7092f5e0e6b833fe3f6b32c82",
+      "construction": "contiguous",
+      "holdout": "BruteForce",
+      "id": "cell-01",
+      "labels": [
+        "Benign",
+        "Botnet",
+        "DDoS",
+        "DoS",
+        "Scan/Recon",
+        "Web/App",
+        "Unknown"
+      ],
+      "model_seeds": {
+        "stage1": 123,
+        "stage2": 133
+      },
+      "partition": "contiguous-123",
+      "partition_seed": 123,
+      "pilot_informed": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "assignment_sha256": "7a119beff34fc5b461838d11fe60e6df0d9aafb7092f5e0e6b833fe3f6b32c82",
+      "construction": "contiguous",
+      "holdout": "DDoS",
+      "id": "cell-02",
+      "labels": [
+        "Benign",
+        "Botnet",
+        "BruteForce",
+        "DoS",
+        "Scan/Recon",
+        "Web/App",
+        "Unknown"
+      ],
+      "model_seeds": {
+        "stage1": 123,
+        "stage2": 133
+      },
+      "partition": "contiguous-123",
+      "partition_seed": 123,
+      "pilot_informed": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "assignment_sha256": "7a119beff34fc5b461838d11fe60e6df0d9aafb7092f5e0e6b833fe3f6b32c82",
+      "construction": "contiguous",
+      "holdout": "DoS",
+      "id": "cell-03",
+      "labels": [
+        "Benign",
+        "Botnet",
+        "BruteForce",
+        "DDoS",
+        "Scan/Recon",
+        "Web/App",
+        "Unknown"
+      ],
+      "model_seeds": {
+        "stage1": 123,
+        "stage2": 133
+      },
+      "partition": "contiguous-123",
+      "partition_seed": 123,
+      "pilot_informed": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "assignment_sha256": "7a119beff34fc5b461838d11fe60e6df0d9aafb7092f5e0e6b833fe3f6b32c82",
+      "construction": "contiguous",
+      "holdout": "Scan/Recon",
+      "id": "cell-04",
+      "labels": [
+        "Benign",
+        "Botnet",
+        "BruteForce",
+        "DDoS",
+        "DoS",
+        "Web/App",
+        "Unknown"
+      ],
+      "model_seeds": {
+        "stage1": 123,
+        "stage2": 133
+      },
+      "partition": "contiguous-123",
+      "partition_seed": 123,
+      "pilot_informed": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "assignment_sha256": "7a119beff34fc5b461838d11fe60e6df0d9aafb7092f5e0e6b833fe3f6b32c82",
+      "construction": "contiguous",
+      "holdout": "Web/App",
+      "id": "cell-05",
+      "labels": [
+        "Benign",
+        "Botnet",
+        "BruteForce",
+        "DDoS",
+        "DoS",
+        "Scan/Recon",
+        "Unknown"
+      ],
+      "model_seeds": {
+        "stage1": 123,
+        "stage2": 133
+      },
+      "partition": "contiguous-123",
+      "partition_seed": 123,
+      "pilot_informed": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "assignment_sha256": "bea038a4b5ddd81421b885dab3f9ff2782d5214ee0ec855f79d0a54c562355e0",
+      "construction": "contiguous",
+      "holdout": "Botnet",
+      "id": "cell-06",
+      "labels": [
+        "Benign",
+        "BruteForce",
+        "DDoS",
+        "DoS",
+        "Scan/Recon",
+        "Web/App",
+        "Unknown"
+      ],
+      "model_seeds": {
+        "stage1": 123,
+        "stage2": 133
+      },
+      "partition": "contiguous-124",
+      "partition_seed": 124,
+      "pilot_informed": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "assignment_sha256": "bea038a4b5ddd81421b885dab3f9ff2782d5214ee0ec855f79d0a54c562355e0",
+      "construction": "contiguous",
+      "holdout": "BruteForce",
+      "id": "cell-07",
+      "labels": [
+        "Benign",
+        "Botnet",
+        "DDoS",
+        "DoS",
+        "Scan/Recon",
+        "Web/App",
+        "Unknown"
+      ],
+      "model_seeds": {
+        "stage1": 123,
+        "stage2": 133
+      },
+      "partition": "contiguous-124",
+      "partition_seed": 124,
+      "pilot_informed": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "assignment_sha256": "bea038a4b5ddd81421b885dab3f9ff2782d5214ee0ec855f79d0a54c562355e0",
+      "construction": "contiguous",
+      "holdout": "DDoS",
+      "id": "cell-08",
+      "labels": [
+        "Benign",
+        "Botnet",
+        "BruteForce",
+        "DoS",
+        "Scan/Recon",
+        "Web/App",
+        "Unknown"
+      ],
+      "model_seeds": {
+        "stage1": 123,
+        "stage2": 133
+      },
+      "partition": "contiguous-124",
+      "partition_seed": 124,
+      "pilot_informed": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "assignment_sha256": "bea038a4b5ddd81421b885dab3f9ff2782d5214ee0ec855f79d0a54c562355e0",
+      "construction": "contiguous",
+      "holdout": "DoS",
+      "id": "cell-09",
+      "labels": [
+        "Benign",
+        "Botnet",
+        "BruteForce",
+        "DDoS",
+        "Scan/Recon",
+        "Web/App",
+        "Unknown"
+      ],
+      "model_seeds": {
+        "stage1": 123,
+        "stage2": 133
+      },
+      "partition": "contiguous-124",
+      "partition_seed": 124,
+      "pilot_informed": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "assignment_sha256": "bea038a4b5ddd81421b885dab3f9ff2782d5214ee0ec855f79d0a54c562355e0",
+      "construction": "contiguous",
+      "holdout": "Scan/Recon",
+      "id": "cell-10",
+      "labels": [
+        "Benign",
+        "Botnet",
+        "BruteForce",
+        "DDoS",
+        "DoS",
+        "Web/App",
+        "Unknown"
+      ],
+      "model_seeds": {
+        "stage1": 123,
+        "stage2": 133
+      },
+      "partition": "contiguous-124",
+      "partition_seed": 124,
+      "pilot_informed": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "assignment_sha256": "bea038a4b5ddd81421b885dab3f9ff2782d5214ee0ec855f79d0a54c562355e0",
+      "construction": "contiguous",
+      "holdout": "Web/App",
+      "id": "cell-11",
+      "labels": [
+        "Benign",
+        "Botnet",
+        "BruteForce",
+        "DDoS",
+        "DoS",
+        "Scan/Recon",
+        "Unknown"
+      ],
+      "model_seeds": {
+        "stage1": 123,
+        "stage2": 133
+      },
+      "partition": "contiguous-124",
+      "partition_seed": 124,
+      "pilot_informed": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "assignment_sha256": "6c787404a43a64a30b9c93278e69c1fccdcc3689d3a0f3d5accbfb27e03fc45d",
+      "construction": "contiguous",
+      "holdout": "Botnet",
+      "id": "cell-12",
+      "labels": [
+        "Benign",
+        "BruteForce",
+        "DDoS",
+        "DoS",
+        "Scan/Recon",
+        "Web/App",
+        "Unknown"
+      ],
+      "model_seeds": {
+        "stage1": 123,
+        "stage2": 133
+      },
+      "partition": "contiguous-125",
+      "partition_seed": 125,
+      "pilot_informed": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "assignment_sha256": "6c787404a43a64a30b9c93278e69c1fccdcc3689d3a0f3d5accbfb27e03fc45d",
+      "construction": "contiguous",
+      "holdout": "BruteForce",
+      "id": "cell-13",
+      "labels": [
+        "Benign",
+        "Botnet",
+        "DDoS",
+        "DoS",
+        "Scan/Recon",
+        "Web/App",
+        "Unknown"
+      ],
+      "model_seeds": {
+        "stage1": 123,
+        "stage2": 133
+      },
+      "partition": "contiguous-125",
+      "partition_seed": 125,
+      "pilot_informed": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "assignment_sha256": "6c787404a43a64a30b9c93278e69c1fccdcc3689d3a0f3d5accbfb27e03fc45d",
+      "construction": "contiguous",
+      "holdout": "DDoS",
+      "id": "cell-14",
+      "labels": [
+        "Benign",
+        "Botnet",
+        "BruteForce",
+        "DoS",
+        "Scan/Recon",
+        "Web/App",
+        "Unknown"
+      ],
+      "model_seeds": {
+        "stage1": 123,
+        "stage2": 133
+      },
+      "partition": "contiguous-125",
+      "partition_seed": 125,
+      "pilot_informed": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "assignment_sha256": "6c787404a43a64a30b9c93278e69c1fccdcc3689d3a0f3d5accbfb27e03fc45d",
+      "construction": "contiguous",
+      "holdout": "DoS",
+      "id": "cell-15",
+      "labels": [
+        "Benign",
+        "Botnet",
+        "BruteForce",
+        "DDoS",
+        "Scan/Recon",
+        "Web/App",
+        "Unknown"
+      ],
+      "model_seeds": {
+        "stage1": 123,
+        "stage2": 133
+      },
+      "partition": "contiguous-125",
+      "partition_seed": 125,
+      "pilot_informed": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "assignment_sha256": "6c787404a43a64a30b9c93278e69c1fccdcc3689d3a0f3d5accbfb27e03fc45d",
+      "construction": "contiguous",
+      "holdout": "Scan/Recon",
+      "id": "cell-16",
+      "labels": [
+        "Benign",
+        "Botnet",
+        "BruteForce",
+        "DDoS",
+        "DoS",
+        "Web/App",
+        "Unknown"
+      ],
+      "model_seeds": {
+        "stage1": 123,
+        "stage2": 133
+      },
+      "partition": "contiguous-125",
+      "partition_seed": 125,
+      "pilot_informed": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "assignment_sha256": "6c787404a43a64a30b9c93278e69c1fccdcc3689d3a0f3d5accbfb27e03fc45d",
+      "construction": "contiguous",
+      "holdout": "Web/App",
+      "id": "cell-17",
+      "labels": [
+        "Benign",
+        "Botnet",
+        "BruteForce",
+        "DDoS",
+        "DoS",
+        "Scan/Recon",
+        "Unknown"
+      ],
+      "model_seeds": {
+        "stage1": 123,
+        "stage2": 133
+      },
+      "partition": "contiguous-125",
+      "partition_seed": 125,
+      "pilot_informed": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "assignment_sha256": "155dd44a9a76ed84996bd77799f88d82f3bc57cbac83f93067c2450759f4237e",
+      "construction": "contiguous",
+      "holdout": "Botnet",
+      "id": "cell-18",
+      "labels": [
+        "Benign",
+        "BruteForce",
+        "DDoS",
+        "DoS",
+        "Scan/Recon",
+        "Web/App",
+        "Unknown"
+      ],
+      "model_seeds": {
+        "stage1": 123,
+        "stage2": 133
+      },
+      "partition": "contiguous-126",
+      "partition_seed": 126,
+      "pilot_informed": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "assignment_sha256": "155dd44a9a76ed84996bd77799f88d82f3bc57cbac83f93067c2450759f4237e",
+      "construction": "contiguous",
+      "holdout": "BruteForce",
+      "id": "cell-19",
+      "labels": [
+        "Benign",
+        "Botnet",
+        "DDoS",
+        "DoS",
+        "Scan/Recon",
+        "Web/App",
+        "Unknown"
+      ],
+      "model_seeds": {
+        "stage1": 123,
+        "stage2": 133
+      },
+      "partition": "contiguous-126",
+      "partition_seed": 126,
+      "pilot_informed": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "assignment_sha256": "155dd44a9a76ed84996bd77799f88d82f3bc57cbac83f93067c2450759f4237e",
+      "construction": "contiguous",
+      "holdout": "DDoS",
+      "id": "cell-20",
+      "labels": [
+        "Benign",
+        "Botnet",
+        "BruteForce",
+        "DoS",
+        "Scan/Recon",
+        "Web/App",
+        "Unknown"
+      ],
+      "model_seeds": {
+        "stage1": 123,
+        "stage2": 133
+      },
+      "partition": "contiguous-126",
+      "partition_seed": 126,
+      "pilot_informed": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "assignment_sha256": "155dd44a9a76ed84996bd77799f88d82f3bc57cbac83f93067c2450759f4237e",
+      "construction": "contiguous",
+      "holdout": "DoS",
+      "id": "cell-21",
+      "labels": [
+        "Benign",
+        "Botnet",
+        "BruteForce",
+        "DDoS",
+        "Scan/Recon",
+        "Web/App",
+        "Unknown"
+      ],
+      "model_seeds": {
+        "stage1": 123,
+        "stage2": 133
+      },
+      "partition": "contiguous-126",
+      "partition_seed": 126,
+      "pilot_informed": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "assignment_sha256": "155dd44a9a76ed84996bd77799f88d82f3bc57cbac83f93067c2450759f4237e",
+      "construction": "contiguous",
+      "holdout": "Scan/Recon",
+      "id": "cell-22",
+      "labels": [
+        "Benign",
+        "Botnet",
+        "BruteForce",
+        "DDoS",
+        "DoS",
+        "Web/App",
+        "Unknown"
+      ],
+      "model_seeds": {
+        "stage1": 123,
+        "stage2": 133
+      },
+      "partition": "contiguous-126",
+      "partition_seed": 126,
+      "pilot_informed": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "assignment_sha256": "155dd44a9a76ed84996bd77799f88d82f3bc57cbac83f93067c2450759f4237e",
+      "construction": "contiguous",
+      "holdout": "Web/App",
+      "id": "cell-23",
+      "labels": [
+        "Benign",
+        "Botnet",
+        "BruteForce",
+        "DDoS",
+        "DoS",
+        "Scan/Recon",
+        "Unknown"
+      ],
+      "model_seeds": {
+        "stage1": 123,
+        "stage2": 133
+      },
+      "partition": "contiguous-126",
+      "partition_seed": 126,
+      "pilot_informed": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "assignment_sha256": "7f75b6eb2d1518c149f980dbb20440a382d967dc9d1aa8f30367070f9510cb0d",
+      "construction": "contiguous",
+      "holdout": "Botnet",
+      "id": "cell-24",
+      "labels": [
+        "Benign",
+        "BruteForce",
+        "DDoS",
+        "DoS",
+        "Scan/Recon",
+        "Web/App",
+        "Unknown"
+      ],
+      "model_seeds": {
+        "stage1": 123,
+        "stage2": 133
+      },
+      "partition": "contiguous-127",
+      "partition_seed": 127,
+      "pilot_informed": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "assignment_sha256": "7f75b6eb2d1518c149f980dbb20440a382d967dc9d1aa8f30367070f9510cb0d",
+      "construction": "contiguous",
+      "holdout": "BruteForce",
+      "id": "cell-25",
+      "labels": [
+        "Benign",
+        "Botnet",
+        "DDoS",
+        "DoS",
+        "Scan/Recon",
+        "Web/App",
+        "Unknown"
+      ],
+      "model_seeds": {
+        "stage1": 123,
+        "stage2": 133
+      },
+      "partition": "contiguous-127",
+      "partition_seed": 127,
+      "pilot_informed": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "assignment_sha256": "7f75b6eb2d1518c149f980dbb20440a382d967dc9d1aa8f30367070f9510cb0d",
+      "construction": "contiguous",
+      "holdout": "DDoS",
+      "id": "cell-26",
+      "labels": [
+        "Benign",
+        "Botnet",
+        "BruteForce",
+        "DoS",
+        "Scan/Recon",
+        "Web/App",
+        "Unknown"
+      ],
+      "model_seeds": {
+        "stage1": 123,
+        "stage2": 133
+      },
+      "partition": "contiguous-127",
+      "partition_seed": 127,
+      "pilot_informed": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "assignment_sha256": "7f75b6eb2d1518c149f980dbb20440a382d967dc9d1aa8f30367070f9510cb0d",
+      "construction": "contiguous",
+      "holdout": "DoS",
+      "id": "cell-27",
+      "labels": [
+        "Benign",
+        "Botnet",
+        "BruteForce",
+        "DDoS",
+        "Scan/Recon",
+        "Web/App",
+        "Unknown"
+      ],
+      "model_seeds": {
+        "stage1": 123,
+        "stage2": 133
+      },
+      "partition": "contiguous-127",
+      "partition_seed": 127,
+      "pilot_informed": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "assignment_sha256": "7f75b6eb2d1518c149f980dbb20440a382d967dc9d1aa8f30367070f9510cb0d",
+      "construction": "contiguous",
+      "holdout": "Scan/Recon",
+      "id": "cell-28",
+      "labels": [
+        "Benign",
+        "Botnet",
+        "BruteForce",
+        "DDoS",
+        "DoS",
+        "Web/App",
+        "Unknown"
+      ],
+      "model_seeds": {
+        "stage1": 123,
+        "stage2": 133
+      },
+      "partition": "contiguous-127",
+      "partition_seed": 127,
+      "pilot_informed": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "assignment_sha256": "7f75b6eb2d1518c149f980dbb20440a382d967dc9d1aa8f30367070f9510cb0d",
+      "construction": "contiguous",
+      "holdout": "Web/App",
+      "id": "cell-29",
+      "labels": [
+        "Benign",
+        "Botnet",
+        "BruteForce",
+        "DDoS",
+        "DoS",
+        "Scan/Recon",
+        "Unknown"
+      ],
+      "model_seeds": {
+        "stage1": 123,
+        "stage2": 133
+      },
+      "partition": "contiguous-127",
+      "partition_seed": 127,
+      "pilot_informed": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "assignment_sha256": "44b48ca56a8240b938ebb5e02c93ab814c94f411a761f08d87403d4df3cc2c7a",
+      "construction": "group-safe",
+      "holdout": "Botnet",
+      "id": "cell-30",
+      "labels": [
+        "Benign",
+        "BruteForce",
+        "DDoS",
+        "DoS",
+        "Scan/Recon",
+        "Web/App",
+        "Unknown"
+      ],
+      "model_seeds": {
+        "stage1": 123,
+        "stage2": 133
+      },
+      "partition": "group-safe-123",
+      "partition_seed": 123,
+      "pilot_informed": true,
+      "status": "NOT_RUN"
+    },
+    {
+      "assignment_sha256": "44b48ca56a8240b938ebb5e02c93ab814c94f411a761f08d87403d4df3cc2c7a",
+      "construction": "group-safe",
+      "holdout": "BruteForce",
+      "id": "cell-31",
+      "labels": [
+        "Benign",
+        "Botnet",
+        "DDoS",
+        "DoS",
+        "Scan/Recon",
+        "Web/App",
+        "Unknown"
+      ],
+      "model_seeds": {
+        "stage1": 123,
+        "stage2": 133
+      },
+      "partition": "group-safe-123",
+      "partition_seed": 123,
+      "pilot_informed": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "assignment_sha256": "44b48ca56a8240b938ebb5e02c93ab814c94f411a761f08d87403d4df3cc2c7a",
+      "construction": "group-safe",
+      "holdout": "DDoS",
+      "id": "cell-32",
+      "labels": [
+        "Benign",
+        "Botnet",
+        "BruteForce",
+        "DoS",
+        "Scan/Recon",
+        "Web/App",
+        "Unknown"
+      ],
+      "model_seeds": {
+        "stage1": 123,
+        "stage2": 133
+      },
+      "partition": "group-safe-123",
+      "partition_seed": 123,
+      "pilot_informed": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "assignment_sha256": "44b48ca56a8240b938ebb5e02c93ab814c94f411a761f08d87403d4df3cc2c7a",
+      "construction": "group-safe",
+      "holdout": "DoS",
+      "id": "cell-33",
+      "labels": [
+        "Benign",
+        "Botnet",
+        "BruteForce",
+        "DDoS",
+        "Scan/Recon",
+        "Web/App",
+        "Unknown"
+      ],
+      "model_seeds": {
+        "stage1": 123,
+        "stage2": 133
+      },
+      "partition": "group-safe-123",
+      "partition_seed": 123,
+      "pilot_informed": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "assignment_sha256": "44b48ca56a8240b938ebb5e02c93ab814c94f411a761f08d87403d4df3cc2c7a",
+      "construction": "group-safe",
+      "holdout": "Scan/Recon",
+      "id": "cell-34",
+      "labels": [
+        "Benign",
+        "Botnet",
+        "BruteForce",
+        "DDoS",
+        "DoS",
+        "Web/App",
+        "Unknown"
+      ],
+      "model_seeds": {
+        "stage1": 123,
+        "stage2": 133
+      },
+      "partition": "group-safe-123",
+      "partition_seed": 123,
+      "pilot_informed": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "assignment_sha256": "44b48ca56a8240b938ebb5e02c93ab814c94f411a761f08d87403d4df3cc2c7a",
+      "construction": "group-safe",
+      "holdout": "Web/App",
+      "id": "cell-35",
+      "labels": [
+        "Benign",
+        "Botnet",
+        "BruteForce",
+        "DDoS",
+        "DoS",
+        "Scan/Recon",
+        "Unknown"
+      ],
+      "model_seeds": {
+        "stage1": 123,
+        "stage2": 133
+      },
+      "partition": "group-safe-123",
+      "partition_seed": 123,
+      "pilot_informed": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "assignment_sha256": "79ba80c9e8d692a84c5c35d8c1749c5a4503f7b876db3a49647b65956b1792c8",
+      "construction": "group-safe",
+      "holdout": "Botnet",
+      "id": "cell-36",
+      "labels": [
+        "Benign",
+        "BruteForce",
+        "DDoS",
+        "DoS",
+        "Scan/Recon",
+        "Web/App",
+        "Unknown"
+      ],
+      "model_seeds": {
+        "stage1": 123,
+        "stage2": 133
+      },
+      "partition": "group-safe-124",
+      "partition_seed": 124,
+      "pilot_informed": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "assignment_sha256": "79ba80c9e8d692a84c5c35d8c1749c5a4503f7b876db3a49647b65956b1792c8",
+      "construction": "group-safe",
+      "holdout": "BruteForce",
+      "id": "cell-37",
+      "labels": [
+        "Benign",
+        "Botnet",
+        "DDoS",
+        "DoS",
+        "Scan/Recon",
+        "Web/App",
+        "Unknown"
+      ],
+      "model_seeds": {
+        "stage1": 123,
+        "stage2": 133
+      },
+      "partition": "group-safe-124",
+      "partition_seed": 124,
+      "pilot_informed": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "assignment_sha256": "79ba80c9e8d692a84c5c35d8c1749c5a4503f7b876db3a49647b65956b1792c8",
+      "construction": "group-safe",
+      "holdout": "DDoS",
+      "id": "cell-38",
+      "labels": [
+        "Benign",
+        "Botnet",
+        "BruteForce",
+        "DoS",
+        "Scan/Recon",
+        "Web/App",
+        "Unknown"
+      ],
+      "model_seeds": {
+        "stage1": 123,
+        "stage2": 133
+      },
+      "partition": "group-safe-124",
+      "partition_seed": 124,
+      "pilot_informed": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "assignment_sha256": "79ba80c9e8d692a84c5c35d8c1749c5a4503f7b876db3a49647b65956b1792c8",
+      "construction": "group-safe",
+      "holdout": "DoS",
+      "id": "cell-39",
+      "labels": [
+        "Benign",
+        "Botnet",
+        "BruteForce",
+        "DDoS",
+        "Scan/Recon",
+        "Web/App",
+        "Unknown"
+      ],
+      "model_seeds": {
+        "stage1": 123,
+        "stage2": 133
+      },
+      "partition": "group-safe-124",
+      "partition_seed": 124,
+      "pilot_informed": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "assignment_sha256": "79ba80c9e8d692a84c5c35d8c1749c5a4503f7b876db3a49647b65956b1792c8",
+      "construction": "group-safe",
+      "holdout": "Scan/Recon",
+      "id": "cell-40",
+      "labels": [
+        "Benign",
+        "Botnet",
+        "BruteForce",
+        "DDoS",
+        "DoS",
+        "Web/App",
+        "Unknown"
+      ],
+      "model_seeds": {
+        "stage1": 123,
+        "stage2": 133
+      },
+      "partition": "group-safe-124",
+      "partition_seed": 124,
+      "pilot_informed": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "assignment_sha256": "79ba80c9e8d692a84c5c35d8c1749c5a4503f7b876db3a49647b65956b1792c8",
+      "construction": "group-safe",
+      "holdout": "Web/App",
+      "id": "cell-41",
+      "labels": [
+        "Benign",
+        "Botnet",
+        "BruteForce",
+        "DDoS",
+        "DoS",
+        "Scan/Recon",
+        "Unknown"
+      ],
+      "model_seeds": {
+        "stage1": 123,
+        "stage2": 133
+      },
+      "partition": "group-safe-124",
+      "partition_seed": 124,
+      "pilot_informed": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "assignment_sha256": "49bb431d73d547c3f7ac65897636f48aa1e6028c46618e5bde52fcd628947a82",
+      "construction": "group-safe",
+      "holdout": "Botnet",
+      "id": "cell-42",
+      "labels": [
+        "Benign",
+        "BruteForce",
+        "DDoS",
+        "DoS",
+        "Scan/Recon",
+        "Web/App",
+        "Unknown"
+      ],
+      "model_seeds": {
+        "stage1": 123,
+        "stage2": 133
+      },
+      "partition": "group-safe-125",
+      "partition_seed": 125,
+      "pilot_informed": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "assignment_sha256": "49bb431d73d547c3f7ac65897636f48aa1e6028c46618e5bde52fcd628947a82",
+      "construction": "group-safe",
+      "holdout": "BruteForce",
+      "id": "cell-43",
+      "labels": [
+        "Benign",
+        "Botnet",
+        "DDoS",
+        "DoS",
+        "Scan/Recon",
+        "Web/App",
+        "Unknown"
+      ],
+      "model_seeds": {
+        "stage1": 123,
+        "stage2": 133
+      },
+      "partition": "group-safe-125",
+      "partition_seed": 125,
+      "pilot_informed": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "assignment_sha256": "49bb431d73d547c3f7ac65897636f48aa1e6028c46618e5bde52fcd628947a82",
+      "construction": "group-safe",
+      "holdout": "DDoS",
+      "id": "cell-44",
+      "labels": [
+        "Benign",
+        "Botnet",
+        "BruteForce",
+        "DoS",
+        "Scan/Recon",
+        "Web/App",
+        "Unknown"
+      ],
+      "model_seeds": {
+        "stage1": 123,
+        "stage2": 133
+      },
+      "partition": "group-safe-125",
+      "partition_seed": 125,
+      "pilot_informed": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "assignment_sha256": "49bb431d73d547c3f7ac65897636f48aa1e6028c46618e5bde52fcd628947a82",
+      "construction": "group-safe",
+      "holdout": "DoS",
+      "id": "cell-45",
+      "labels": [
+        "Benign",
+        "Botnet",
+        "BruteForce",
+        "DDoS",
+        "Scan/Recon",
+        "Web/App",
+        "Unknown"
+      ],
+      "model_seeds": {
+        "stage1": 123,
+        "stage2": 133
+      },
+      "partition": "group-safe-125",
+      "partition_seed": 125,
+      "pilot_informed": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "assignment_sha256": "49bb431d73d547c3f7ac65897636f48aa1e6028c46618e5bde52fcd628947a82",
+      "construction": "group-safe",
+      "holdout": "Scan/Recon",
+      "id": "cell-46",
+      "labels": [
+        "Benign",
+        "Botnet",
+        "BruteForce",
+        "DDoS",
+        "DoS",
+        "Web/App",
+        "Unknown"
+      ],
+      "model_seeds": {
+        "stage1": 123,
+        "stage2": 133
+      },
+      "partition": "group-safe-125",
+      "partition_seed": 125,
+      "pilot_informed": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "assignment_sha256": "49bb431d73d547c3f7ac65897636f48aa1e6028c46618e5bde52fcd628947a82",
+      "construction": "group-safe",
+      "holdout": "Web/App",
+      "id": "cell-47",
+      "labels": [
+        "Benign",
+        "Botnet",
+        "BruteForce",
+        "DDoS",
+        "DoS",
+        "Scan/Recon",
+        "Unknown"
+      ],
+      "model_seeds": {
+        "stage1": 123,
+        "stage2": 133
+      },
+      "partition": "group-safe-125",
+      "partition_seed": 125,
+      "pilot_informed": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "assignment_sha256": "65078db58ac170827df0613a38f262aac4c95405080b37a724e768884065f737",
+      "construction": "group-safe",
+      "holdout": "Botnet",
+      "id": "cell-48",
+      "labels": [
+        "Benign",
+        "BruteForce",
+        "DDoS",
+        "DoS",
+        "Scan/Recon",
+        "Web/App",
+        "Unknown"
+      ],
+      "model_seeds": {
+        "stage1": 123,
+        "stage2": 133
+      },
+      "partition": "group-safe-126",
+      "partition_seed": 126,
+      "pilot_informed": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "assignment_sha256": "65078db58ac170827df0613a38f262aac4c95405080b37a724e768884065f737",
+      "construction": "group-safe",
+      "holdout": "BruteForce",
+      "id": "cell-49",
+      "labels": [
+        "Benign",
+        "Botnet",
+        "DDoS",
+        "DoS",
+        "Scan/Recon",
+        "Web/App",
+        "Unknown"
+      ],
+      "model_seeds": {
+        "stage1": 123,
+        "stage2": 133
+      },
+      "partition": "group-safe-126",
+      "partition_seed": 126,
+      "pilot_informed": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "assignment_sha256": "65078db58ac170827df0613a38f262aac4c95405080b37a724e768884065f737",
+      "construction": "group-safe",
+      "holdout": "DDoS",
+      "id": "cell-50",
+      "labels": [
+        "Benign",
+        "Botnet",
+        "BruteForce",
+        "DoS",
+        "Scan/Recon",
+        "Web/App",
+        "Unknown"
+      ],
+      "model_seeds": {
+        "stage1": 123,
+        "stage2": 133
+      },
+      "partition": "group-safe-126",
+      "partition_seed": 126,
+      "pilot_informed": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "assignment_sha256": "65078db58ac170827df0613a38f262aac4c95405080b37a724e768884065f737",
+      "construction": "group-safe",
+      "holdout": "DoS",
+      "id": "cell-51",
+      "labels": [
+        "Benign",
+        "Botnet",
+        "BruteForce",
+        "DDoS",
+        "Scan/Recon",
+        "Web/App",
+        "Unknown"
+      ],
+      "model_seeds": {
+        "stage1": 123,
+        "stage2": 133
+      },
+      "partition": "group-safe-126",
+      "partition_seed": 126,
+      "pilot_informed": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "assignment_sha256": "65078db58ac170827df0613a38f262aac4c95405080b37a724e768884065f737",
+      "construction": "group-safe",
+      "holdout": "Scan/Recon",
+      "id": "cell-52",
+      "labels": [
+        "Benign",
+        "Botnet",
+        "BruteForce",
+        "DDoS",
+        "DoS",
+        "Web/App",
+        "Unknown"
+      ],
+      "model_seeds": {
+        "stage1": 123,
+        "stage2": 133
+      },
+      "partition": "group-safe-126",
+      "partition_seed": 126,
+      "pilot_informed": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "assignment_sha256": "65078db58ac170827df0613a38f262aac4c95405080b37a724e768884065f737",
+      "construction": "group-safe",
+      "holdout": "Web/App",
+      "id": "cell-53",
+      "labels": [
+        "Benign",
+        "Botnet",
+        "BruteForce",
+        "DDoS",
+        "DoS",
+        "Scan/Recon",
+        "Unknown"
+      ],
+      "model_seeds": {
+        "stage1": 123,
+        "stage2": 133
+      },
+      "partition": "group-safe-126",
+      "partition_seed": 126,
+      "pilot_informed": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "assignment_sha256": "51f13b423a99520ca8a3cf02f4ae441b4fae9b8f5a31d1c15eae2f06e587fd11",
+      "construction": "group-safe",
+      "holdout": "Botnet",
+      "id": "cell-54",
+      "labels": [
+        "Benign",
+        "BruteForce",
+        "DDoS",
+        "DoS",
+        "Scan/Recon",
+        "Web/App",
+        "Unknown"
+      ],
+      "model_seeds": {
+        "stage1": 123,
+        "stage2": 133
+      },
+      "partition": "group-safe-127",
+      "partition_seed": 127,
+      "pilot_informed": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "assignment_sha256": "51f13b423a99520ca8a3cf02f4ae441b4fae9b8f5a31d1c15eae2f06e587fd11",
+      "construction": "group-safe",
+      "holdout": "BruteForce",
+      "id": "cell-55",
+      "labels": [
+        "Benign",
+        "Botnet",
+        "DDoS",
+        "DoS",
+        "Scan/Recon",
+        "Web/App",
+        "Unknown"
+      ],
+      "model_seeds": {
+        "stage1": 123,
+        "stage2": 133
+      },
+      "partition": "group-safe-127",
+      "partition_seed": 127,
+      "pilot_informed": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "assignment_sha256": "51f13b423a99520ca8a3cf02f4ae441b4fae9b8f5a31d1c15eae2f06e587fd11",
+      "construction": "group-safe",
+      "holdout": "DDoS",
+      "id": "cell-56",
+      "labels": [
+        "Benign",
+        "Botnet",
+        "BruteForce",
+        "DoS",
+        "Scan/Recon",
+        "Web/App",
+        "Unknown"
+      ],
+      "model_seeds": {
+        "stage1": 123,
+        "stage2": 133
+      },
+      "partition": "group-safe-127",
+      "partition_seed": 127,
+      "pilot_informed": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "assignment_sha256": "51f13b423a99520ca8a3cf02f4ae441b4fae9b8f5a31d1c15eae2f06e587fd11",
+      "construction": "group-safe",
+      "holdout": "DoS",
+      "id": "cell-57",
+      "labels": [
+        "Benign",
+        "Botnet",
+        "BruteForce",
+        "DDoS",
+        "Scan/Recon",
+        "Web/App",
+        "Unknown"
+      ],
+      "model_seeds": {
+        "stage1": 123,
+        "stage2": 133
+      },
+      "partition": "group-safe-127",
+      "partition_seed": 127,
+      "pilot_informed": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "assignment_sha256": "51f13b423a99520ca8a3cf02f4ae441b4fae9b8f5a31d1c15eae2f06e587fd11",
+      "construction": "group-safe",
+      "holdout": "Scan/Recon",
+      "id": "cell-58",
+      "labels": [
+        "Benign",
+        "Botnet",
+        "BruteForce",
+        "DDoS",
+        "DoS",
+        "Web/App",
+        "Unknown"
+      ],
+      "model_seeds": {
+        "stage1": 123,
+        "stage2": 133
+      },
+      "partition": "group-safe-127",
+      "partition_seed": 127,
+      "pilot_informed": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "assignment_sha256": "51f13b423a99520ca8a3cf02f4ae441b4fae9b8f5a31d1c15eae2f06e587fd11",
+      "construction": "group-safe",
+      "holdout": "Web/App",
+      "id": "cell-59",
+      "labels": [
+        "Benign",
+        "Botnet",
+        "BruteForce",
+        "DDoS",
+        "DoS",
+        "Scan/Recon",
+        "Unknown"
+      ],
+      "model_seeds": {
+        "stage1": 123,
+        "stage2": 133
+      },
+      "partition": "group-safe-127",
+      "partition_seed": 127,
+      "pilot_informed": false,
+      "status": "NOT_RUN"
+    }
+  ],
+  "dependencies": {
+    "diagnostic": [
+      "pretest-seal",
+      "prepare"
+    ],
+    "evaluation": [
+      "pretest-seal",
+      "diagnostic",
+      "selection"
+    ],
+    "fit1": [
+      "prepare"
+    ],
+    "fit2": [
+      "prepare",
+      "fit1"
+    ],
+    "partition": [],
+    "prepare": [
+      "partition"
+    ],
+    "pretest-seal": [
+      "all 60 terminal pretest dispositions"
+    ],
+    "selection": [
+      "validation-scores"
+    ],
+    "summaries": [
+      "all 60 terminal cell dispositions"
+    ],
+    "validation-scores": [
+      "fit1",
+      "fit2"
+    ]
+  },
+  "scientific_freeze_sha256": "1422f9f9a8dc0832db5453d999fcc3874a4b6927f192bdff9282d1bbce78c3ac",
+  "scope": "C04_REPEATED_CICIDS2017_PARTITIONS"
+}

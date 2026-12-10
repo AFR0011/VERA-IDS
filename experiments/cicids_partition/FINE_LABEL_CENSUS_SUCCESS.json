@@ -1,0 +1,229 @@
+{
+  "audit_sha256": "95e281fdc491be5e850cfc00c2f86166829accca69219de53274444be2f80db0",
+  "available_host_ram": "TELEMETRY_ONLY",
+  "boundary": "Existing target assignments only; no labels changed; metadata does not independently validate attack behavior",
+  "counts": [
+    {
+      "attempted_category": "-1",
+      "family": "Benign",
+      "fine_label": "BENIGN",
+      "rows": 1582561
+    },
+    {
+      "attempted_category": "-1",
+      "family": "Botnet",
+      "fine_label": "Botnet",
+      "rows": 736
+    },
+    {
+      "attempted_category": "1",
+      "family": "Botnet",
+      "fine_label": "Botnet - Attempted",
+      "rows": 4067
+    },
+    {
+      "attempted_category": "-1",
+      "family": "BruteForce",
+      "fine_label": "FTP-Patator",
+      "rows": 3972
+    },
+    {
+      "attempted_category": "0",
+      "family": "BruteForce",
+      "fine_label": "FTP-Patator - Attempted",
+      "rows": 10
+    },
+    {
+      "attempted_category": "2",
+      "family": "BruteForce",
+      "fine_label": "FTP-Patator - Attempted",
+      "rows": 2
+    },
+    {
+      "attempted_category": "-1",
+      "family": "BruteForce",
+      "fine_label": "SSH-Patator",
+      "rows": 2961
+    },
+    {
+      "attempted_category": "3",
+      "family": "BruteForce",
+      "fine_label": "SSH-Patator - Attempted",
+      "rows": 27
+    },
+    {
+      "attempted_category": "-1",
+      "family": "BruteForce",
+      "fine_label": "Web Attack - Brute Force",
+      "rows": 73
+    },
+    {
+      "attempted_category": "0",
+      "family": "BruteForce",
+      "fine_label": "Web Attack - Brute Force - Attempted",
+      "rows": 1214
+    },
+    {
+      "attempted_category": "2",
+      "family": "BruteForce",
+      "fine_label": "Web Attack - Brute Force - Attempted",
+      "rows": 7
+    },
+    {
+      "attempted_category": "4",
+      "family": "BruteForce",
+      "fine_label": "Web Attack - Brute Force - Attempted",
+      "rows": 71
+    },
+    {
+      "attempted_category": "-1",
+      "family": "DDoS",
+      "fine_label": "DDoS",
+      "rows": 95144
+    },
+    {
+      "attempted_category": "-1",
+      "family": "DoS",
+      "fine_label": "DoS GoldenEye",
+      "rows": 7567
+    },
+    {
+      "attempted_category": "0",
+      "family": "DoS",
+      "fine_label": "DoS GoldenEye - Attempted",
+      "rows": 80
+    },
+    {
+      "attempted_category": "-1",
+      "family": "DoS",
+      "fine_label": "DoS Hulk",
+      "rows": 158468
+    },
+    {
+      "attempted_category": "0",
+      "family": "DoS",
+      "fine_label": "DoS Hulk - Attempted",
+      "rows": 579
+    },
+    {
+      "attempted_category": "4",
+      "family": "DoS",
+      "fine_label": "DoS Hulk - Attempted",
+      "rows": 2
+    },
+    {
+      "attempted_category": "-1",
+      "family": "DoS",
+      "fine_label": "DoS Slowhttptest",
+      "rows": 1740
+    },
+    {
+      "attempted_category": "0",
+      "family": "DoS",
+      "fine_label": "DoS Slowhttptest - Attempted",
+      "rows": 563
+    },
+    {
+      "attempted_category": "4",
+      "family": "DoS",
+      "fine_label": "DoS Slowhttptest - Attempted",
+      "rows": 1
+    },
+    {
+      "attempted_category": "6",
+      "family": "DoS",
+      "fine_label": "DoS Slowhttptest - Attempted",
+      "rows": 2804
+    },
+    {
+      "attempted_category": "-1",
+      "family": "DoS",
+      "fine_label": "DoS Slowloris",
+      "rows": 3859
+    },
+    {
+      "attempted_category": "0",
+      "family": "DoS",
+      "fine_label": "DoS Slowloris - Attempted",
+      "rows": 1705
+    },
+    {
+      "attempted_category": "2",
+      "family": "DoS",
+      "fine_label": "DoS Slowloris - Attempted",
+      "rows": 3
+    },
+    {
+      "attempted_category": "4",
+      "family": "DoS",
+      "fine_label": "DoS Slowloris - Attempted",
+      "rows": 1
+    },
+    {
+      "attempted_category": "5",
+      "family": "DoS",
+      "fine_label": "DoS Slowloris - Attempted",
+      "rows": 138
+    },
+    {
+      "attempted_category": "-1",
+      "family": "Scan/Recon",
+      "fine_label": "Infiltration - Portscan",
+      "rows": 71767
+    },
+    {
+      "attempted_category": "-1",
+      "family": "Scan/Recon",
+      "fine_label": "Portscan",
+      "rows": 159066
+    },
+    {
+      "attempted_category": "-1",
+      "family": "Web/App",
+      "fine_label": "Web Attack - SQL Injection",
+      "rows": 13
+    },
+    {
+      "attempted_category": "0",
+      "family": "Web/App",
+      "fine_label": "Web Attack - SQL Injection - Attempted",
+      "rows": 1
+    },
+    {
+      "attempted_category": "2",
+      "family": "Web/App",
+      "fine_label": "Web Attack - SQL Injection - Attempted",
+      "rows": 4
+    },
+    {
+      "attempted_category": "-1",
+      "family": "Web/App",
+      "fine_label": "Web Attack - XSS",
+      "rows": 18
+    },
+    {
+      "attempted_category": "0",
+      "family": "Web/App",
+      "fine_label": "Web Attack - XSS - Attempted",
+      "rows": 651
+    },
+    {
+      "attempted_category": "2",
+      "family": "Web/App",
+      "fine_label": "Web Attack - XSS - Attempted",
+      "rows": 4
+    }
+  ],
+  "deadline_seconds": 900,
+  "elapsed_seconds": 2.452999999979511,
+  "max_worker_rss_bytes": 4294967296,
+  "peak_worker_rss_bytes": 168964096,
+  "rows": 2099879,
+  "scope": "CICIDS_RETAINED_CORPUS_FINE_LABEL_CENSUS_READONLY",
+  "source_inventory_sha256": "3fd673cc7ee3102af2089e4e583b835ee0d3df1c0a4f088fc00694b1d3398863",
+  "source_unchanged": true,
+  "status": "COMPLETE",
+  "stdout_sha256": "982e88d091ae07e23cc19c0717e67f151ff9e43ce4797ac7e55e5a00802a6d62",
+  "verification": "All seven family totals independently match the 20-unit metadata census",
+  "verification_date": "2026-12-03"
+}

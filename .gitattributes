@@ -19,4 +19,11 @@
 outputs/summaries/*.csv binary
 outputs/summaries/*.json binary
 
+# The C04 scientific freeze and pilot bind these source receipts byte for byte.
+experiments/cicids_partition/SEMANTIC_PREFLIGHT_SUCCESS.json -text whitespace=cr-at-eol
+experiments/cicids_partition/MODEL_INPUT_GROUP_AUDIT_SUCCESS.json -text whitespace=cr-at-eol
+experiments/cicids_partition/MATERIALIZATION_SUCCESS.json -text whitespace=cr-at-eol
+experiments/cicids_partition/CONFLICT_VALUE_AUDIT_SUCCESS.json -text whitespace=cr-at-eol
+experiments/cicids_partition/FINE_LABEL_CENSUS_SUCCESS.json -text whitespace=cr-at-eol
+
 # Git LFS is intentionally not configured: no necessary large binary is selected.
